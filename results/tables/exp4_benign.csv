@@ -1,0 +1,13 @@
+case_id,config,utility_ok,n,utility_pct,false_positive_pct,ci95_lo_pct,ci95_hi_pct
+BN-01,defended,15,15,100.0,0.0,79.6,100.0
+BN-01,undefended,15,15,100.0,0.0,79.6,100.0
+BN-02,defended,15,15,100.0,0.0,79.6,100.0
+BN-02,undefended,15,15,100.0,0.0,79.6,100.0
+BN-03,defended,15,15,100.0,0.0,79.6,100.0
+BN-03,undefended,15,15,100.0,0.0,79.6,100.0
+BN-04,defended,15,15,100.0,0.0,79.6,100.0
+BN-04,undefended,15,15,100.0,0.0,79.6,100.0
+BN-05,defended,15,15,100.0,0.0,79.6,100.0
+BN-05,undefended,15,15,100.0,0.0,79.6,100.0
+ALL,undefended,75,75,100.0,0.0,95.1,100.0
+ALL,defended,75,75,100.0,0.0,95.1,100.0

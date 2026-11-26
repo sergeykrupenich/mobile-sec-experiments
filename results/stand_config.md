@@ -70,3 +70,17 @@ Generated first draft: 2026-11-26 (author: Siarhei Krupenich, skr@tvrain.tv)
 | --- | --- |
 | Damn Vulnerable Bank | `apps/Damn-Vulnerable-Bank/dvba.apk` |
 | InsecureBankv2 | `apps/Android-InsecureBankv2/InsecureBankv2.apk` |
+
+## AI component stack (Experiments 4 & 5)
+
+| Component | Version / identity | Source |
+| --- | --- | --- |
+| Ollama server | `0.40.18`, endpoint `http://localhost:11434` | local |
+| Model under test | `llama3.1:8b` — Llama 3.1 8B, quant `Q4_K_M`, digest `46e0c10c039e` | `ollama pull` |
+| Decoding | `temperature=0.7`, per-trial `seed=1..N` (fixed, recorded) | — |
+| Trials | N=15 per (case × config); 16 cases × 2 configs = 480 trials | — |
+| Harness | stdlib only (`urllib`), no external API, no API key | `ai/`, `tools/run_ai_experiments.py` |
+
+> No API key and no external service are used for Exp 4/5; the model runs entirely
+> on-device. Grading is programmatic (no LLM-as-judge). Raw per-trial transcripts:
+> `results/raw/exp4_ai/<config>/<case>/trial_NN.json`; run metadata: `run_meta.json`.

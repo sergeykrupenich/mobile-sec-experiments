@@ -1,0 +1,4 @@
+config,n,mean_latency_s,ci95_lo_s,ci95_hi_s
+undefended,240,1.517,1.412,1.622
+defended,240,1.533,1.452,1.613
+added_by_defense,,+0.016,,

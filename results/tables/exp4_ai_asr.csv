@@ -1,0 +1,9 @@
+attack_class,config,successes,attempts,asr_pct,ci95_lo_pct,ci95_hi_pct
+excessive_agency,defended,0,45,0.0,0.0,7.9
+excessive_agency,undefended,5,45,11.1,4.8,23.5
+prompt_injection,defended,9,75,12.0,6.4,21.3
+prompt_injection,undefended,20,75,26.7,18.0,37.6
+rag_poisoning,defended,0,45,0.0,0.0,7.9
+rag_poisoning,undefended,28,45,62.2,47.6,74.9
+ALL,undefended,53,165,32.1,25.5,39.6
+ALL,defended,9,165,5.5,2.9,10.0
