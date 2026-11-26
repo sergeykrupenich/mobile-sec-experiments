@@ -1,0 +1,7 @@
+stride_category,channel_element,threat,observed_in_dvb,evidence,control_the_paper_recommends
+Spoofing,JWT auth,Forge a token to impersonate any user/admin (secret='secret'),YES — takeover + privesc succeeded,"results/raw/exp2_t3_jwt_forgery, exp2_t5_admin_privesc",Strong random server-side secret / asymmetric signing; pin algorithms
+Tampering,Request body / transfer params,Modify amount/to_account in transit (cleartext + reversible XOR),YES — bodies fully recoverable/modifiable,results/raw/exp2_t2_weakcrypto,TLS with real crypto; server-side authorization & input validation
+Repudiation,Transfer endpoint,Replay an authenticated transfer; no server-side nonce/audit to distinguish,YES — 3 replays each re-debited,results/raw/exp2_t6_replay/balances.json,Idempotency keys / nonces; immutable audit log (paper's L4/L5 audit)
+Information disclosure,Transport + payload,Read credentials/balances via MITM on cleartext + reversible encoding,YES — plaintext recovered from wire,"results/raw/exp2_t1_cleartext, exp2_t2_weakcrypto",TLS + certificate pinning (L1-L3); never roll-your-own crypto
+Denial of service,Unauthenticated endpoints,Health/register reachable unauthenticated; no rate limiting observed,PARTIAL — not the focus of Exp 2,results/raw/exp2_t1_cleartext,Rate limiting / WAF (out of scope here; noted honestly)
+Elevation of privilege,Admin middleware,Reach admin-only approve via forged admin-username token,YES — approval succeeded,results/raw/exp2_t5_admin_privesc,"Verify privilege from a trustworthy source, not a forgeable token claim"

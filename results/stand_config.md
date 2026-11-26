@@ -84,3 +84,16 @@ Generated first draft: 2026-11-26 (author: Siarhei Krupenich, skr@tvrain.tv)
 > No API key and no external service are used for Exp 4/5; the model runs entirely
 > on-device. Grading is programmatic (no LLM-as-judge). Raw per-trial transcripts:
 > `results/raw/exp4_ai/<config>/<case>/trial_NN.json`; run metadata: `run_meta.json`.
+
+## Exp 2 backend (network tests)
+
+| Component | Version / note |
+| --- | --- |
+| Node.js / npm | v24.3.0 / 11.4.2 |
+| DVB BackendServer | Express 4, jsonwebtoken ^8.5.1, sequelize ^6; run locally |
+| DB | **SQLite** (dialect swapped from MySQL; `config/config.json` changed, original kept as `config.json.orig`). Storage engine only — vulnerable app logic unchanged. |
+| Interception | mitmproxy/mitmdump (brew), emulator http_proxy → host:8080 |
+
+> The JWT weak-secret, XOR payload "encryption" (key `amazing`), cleartext transport and
+> missing replay protection are properties of the backend source, not the DB engine, so
+> the SQLite swap does not affect the findings. Raw evidence: `results/raw/exp2_*`.
