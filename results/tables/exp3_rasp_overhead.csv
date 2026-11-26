@@ -1,0 +1,14 @@
+metric,variant,value,unit,N,spread_lo,spread_hi,spread_kind
+startup_waittime,baseline,544.5,ms,20,530.5,580.0,IQR
+startup_totaltime,baseline,541.5,ms,20,528.5,575.5,IQR
+apk_size,baseline,5740.5,KiB,1,,,
+startup_waittime,l1l3,573.0,ms,12,527.0,639.0,IQR
+apk_size,l1l3,5740.8,KiB,1,,,
+startup_waittime,l1l5,612,ms,13,533.5,688.5,IQR
+apk_size,l1l5,5740.8,KiB,1,,,
+cpu_pct_bypass,baseline,0.0,%,6,0.0,0.0,range
+cpu_pct_bypass,l1l3,0.0,%,6,0.0,0.0,range
+cpu_pct_bypass,l1l5,0.0,%,6,0.0,0.0,range
+memory_pss_bypass,baseline,80.8,MiB,6,80.8,80.9,IQR
+memory_pss_bypass,l1l3,81.0,MiB,6,81.0,81.0,IQR
+memory_pss_bypass,l1l5,81.1,MiB,6,81.0,81.1,IQR

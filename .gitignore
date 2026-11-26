@@ -8,3 +8,6 @@ ai/.env
 methodology_raw_confidential/
 apps/
 tools/gradle-dist/
+tools/frida/frida-server
+tools/frida/frida-server-16
+tools/frida/*.xz

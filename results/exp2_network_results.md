@@ -49,8 +49,10 @@ python3 tools/make_exp2_artifacts.py   # dataflow.svg + STRIDE table
   storage engine differs; the vulnerable code paths exercised are the upstream ones. The
   swap is recorded in `config/config.json` (original kept as `config.json.orig`) and in
   `results/stand_config.md`.
-- The end-to-end **MITM-with-the-APK** capture (driving the real app through mitmproxy)
-  is pending the `baseline` RASP flavor: the shipped app detects the rooted emulator /
-  Frida and calls `finish()`, so it will not run here until defenses are toggled off
-  (that flavor is built in Exp 3). On-the-wire readability is already proven at the
-  protocol level by `weak_payload_crypto` (plaintext recovered from a captured response).
+- The end-to-end **MITM-with-the-APK** capture is **done** (Exp 2 Phase C): the baseline
+  RASP flavor (built in Exp 3) runs on the emulator; its traffic was routed through
+  mitmproxy, the real health-check request/response captured in cleartext, and the
+  response `enc_data` decrypted to `{"message":"Success"}…` with the hardcoded XOR key.
+  Evidence: `results/raw/exp2_mitm/decrypted_capture.txt`, `flows2.mitm`, `mitm_console2.log`.
+  (The shipped l1l3/l1l5 flavors detect the rooted emulator / Frida and `finish()`, which
+  is why the defenseless baseline flavor was used for the live capture.)

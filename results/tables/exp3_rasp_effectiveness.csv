@@ -1,0 +1,9 @@
+attack,variant,layer_targeted,outcome,evidence_path,notes
+frida_root_detection,l1l3,L1-L3,blocked,results/raw/exp3_frida_root_naive_l1l3,"Naive attacker (frida-server running, no bypass): L1-L3 root/frida check fired -> app exited (blocked)."
+frida_root_bypass,l1l3,L1-L3,succeeded,results/raw/exp3_frida_root_bypass_l1l3,"With frida hooking root/emulator/frida checks, the app ran (L1-L3 bypassed). L4/L5 add no anti-Frida/anti-root beyond L1-L3."
+accessibility_abuse,l1l3,L4,succeeded,results/raw/exp3_accessibility_abuse_l1l3,"Accessibility service enabled (overlay/accessibility abuse), L1-L3 bypassed. L4 monitor absent -> abuse undetected (app ran)."
+dex_modification,l1l3,L4,succeeded,results/raw/exp3_dex_modification_l1l3,"APK repackaged/re-signed with attacker key, L1-L3 bypassed. L4 integrity absent -> modified app ran."
+frida_root_detection,l1l5,L1-L3,blocked,results/raw/exp3_frida_root_naive_l1l5,"Naive attacker (frida-server running, no bypass): L1-L3 root/frida check fired -> app exited (blocked)."
+frida_root_bypass,l1l5,L1-L3,succeeded,results/raw/exp3_frida_root_bypass_l1l5,"With frida hooking root/emulator/frida checks, the app ran (L1-L3 bypassed). L4/L5 add no anti-Frida/anti-root beyond L1-L3."
+accessibility_abuse,l1l5,L4,blocked,results/raw/exp3_accessibility_abuse_l1l5,"Accessibility service enabled (overlay/accessibility abuse), L1-L3 bypassed. L4 Accessibility monitor detected it -> app exited (blocked)."
+dex_modification,l1l5,L4,blocked,results/raw/exp3_dex_modification_l1l5,"APK repackaged/re-signed with attacker key, L1-L3 bypassed. L4 integrity (pinned signature) detected the new signer -> app exited (blocked)."

@@ -1,0 +1,77 @@
+apply plugin: 'com.android.application'
+apply plugin: 'com.google.gms.google-services'
+
+android {
+    compileSdkVersion 33
+
+    defaultConfig {
+        applicationId "com.app.damnvulnerablebank"
+        minSdkVersion 21
+        targetSdkVersion 29
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // Exp 3: three RASP flavors, toggled purely by BuildConfig so the same code base
+    // measures baseline (no defenses) vs L1-L3 (shipped RASP) vs L1-L5 (+ proposed L4/L5).
+    flavorDimensions "rasp"
+    productFlavors {
+        baseline {
+            dimension "rasp"
+            buildConfigField "boolean", "RASP_L1L3", "false"
+            buildConfigField "boolean", "RASP_L4", "false"
+            buildConfigField "boolean", "RASP_L5", "false"
+            buildConfigField "String", "EXPECTED_SIG_SHA256", "\"01fa44a94bdcef9606304a8482ca362e9283e3df6d7014fc7a3acc09977e3098\""
+        }
+        l1l3 {
+            dimension "rasp"
+            buildConfigField "boolean", "RASP_L1L3", "true"
+            buildConfigField "boolean", "RASP_L4", "false"
+            buildConfigField "boolean", "RASP_L5", "false"
+            buildConfigField "String", "EXPECTED_SIG_SHA256", "\"01fa44a94bdcef9606304a8482ca362e9283e3df6d7014fc7a3acc09977e3098\""
+        }
+        l1l5 {
+            dimension "rasp"
+            buildConfigField "boolean", "RASP_L1L3", "true"
+            buildConfigField "boolean", "RASP_L4", "true"
+            buildConfigField "boolean", "RASP_L5", "true"
+            buildConfigField "String", "EXPECTED_SIG_SHA256", "\"01fa44a94bdcef9606304a8482ca362e9283e3df6d7014fc7a3acc09977e3098\""
+        }
+    }
+    externalNativeBuild {
+        cmake {
+            path file('CMakeLists.txt')
+            version '3.22.1'
+        }
+    }
+    ndkVersion '26.3.11579264'
+    lintOptions {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: "libs", include: ["*.jar"])
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.0.1'
+    implementation 'androidx.biometric:biometric:1.0.1'
+    implementation 'com.scottyab:rootbeer-lib:0.0.8'
+    implementation 'com.google.firebase:firebase-auth:19.4.0'
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.2.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'com.google.android.material:material:1.1.0'
+    // com.hanks:passcodeview:0.1.2 removed: jcenter-only, unused in source/res/manifest (build-tooling fix only)
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'com.android.volley:volley:1.2.1' // was 1.1.1 (jcenter); 1.2.1 on Google maven, behavior-compatible
+}

@@ -97,3 +97,19 @@ Generated first draft: 2026-11-26 (author: Siarhei Krupenich, skr@tvrain.tv)
 > The JWT weak-secret, XOR payload "encryption" (key `amazing`), cleartext transport and
 > missing replay protection are properties of the backend source, not the DB engine, so
 > the SQLite swap does not affect the findings. Raw evidence: `results/raw/exp2_*`.
+
+## Exp 3 RASP (device)
+
+| Component | Version / note |
+| --- | --- |
+| Emulator | AVD `rasp_test`, Android 11, arm64-v8a, **rooted** (adbd root) |
+| Build | JDK 17 (brew openjdk@17), Gradle 7.6.3, NDK 26.3.11579264 |
+| Flavors | `baseline` / `l1l3` / `l1l5` via productFlavors + BuildConfig (`RASP_L1L3/L4/L5`) |
+| L4/L5 modules | `RaspL4.java` (integrity: pinned signer SHA-256 `01fa44a9…7e3098`; Accessibility monitor), `RaspL5.java` (on-device anomaly monitor) |
+| Frida | client+server **16.7.19** android-arm64 (17.x unbundles the Java bridge) |
+| Attacks | frida bypass `tools/frida/bypass_l1l3.js`; accessibility via `settings`; DEX-mod via apksigner re-sign with attacker key |
+
+> l1l3/l1l5 self-terminate on the rooted emulator (root/Frida detected). L4 attack tests
+> run with L1-L3 bypassed via frida (the real attacker workflow); overhead memory/CPU
+> measured with the same bypass on all flavors so inter-flavor deltas isolate the RASP cost.
+> Debug keystore cert pinned in BuildConfig for L4 integrity. Raw: `results/raw/exp3_*`.
