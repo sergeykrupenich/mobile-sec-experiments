@@ -1,0 +1,6 @@
+app	source_dir	apk
+DamnVulnerableBank	apps/Damn-Vulnerable-Bank/DamnVulnerableBank	apps/Damn-Vulnerable-Bank/dvba.apk
+InsecureBankv2	apps/Android-InsecureBankv2/InsecureBankv2	apps/Android-InsecureBankv2/InsecureBankv2.apk
+AndroGoat	apps/AndroGoat/app
+DIVA	apps/diva-android/app
+OVAA	apps/ovaa/app

@@ -1,0 +1,72 @@
+# stand_config.md — Testbed environment & versions
+
+> Reviewer point 5 asks for exact tool/SDK/image/commit versions. This file is the
+> authoritative record. Values marked `pending install` are filled in automatically by
+> `tools/record_versions.sh` after the toolchain is installed. Nothing here is estimated;
+> a blank/pending cell means the tool was not yet installed at the time of writing.
+
+Generated first draft: 2026-11-26 (author: Siarhei Krupenich, skr@tvrain.tv)
+
+## Host
+
+| Item | Value |
+| --- | --- |
+| Machine | Apple MacBook Pro, Apple M1 Pro (arm64) |
+| OS | macOS 27.2.1 (build 26B131) / Darwin 27.2.0 |
+| Free disk at start | ~79 GB |
+| git | 2.54.0 (Apple Git-157) |
+| Homebrew | 7.0.13 |
+| JDK (system) | OpenJDK 18.0.2.1 (javac 18.0.2.1) |
+| Node | v24.3.0 |
+| Python (system) | 3.9.6 (Xcode) — NOT used for analysis |
+| Python (analysis venv) | pending install (python@3.12 venv under `venv/`) |
+
+## Android
+
+| Item | Value |
+| --- | --- |
+| Android SDK root | ~/Library/Android/sdk |
+| adb | 1.0.41 |
+| Installed platforms | android-24 … android-37, incl. 30/31/33/34/35/36 |
+| Installed system-images | android-26, android-30, android-35, android-36 |
+| Emulator AVD (attack target) | `rasp_test` — android-30 google_apis arm64-v8a (pixel_4, rootable via `adb root`), created manually (legacy avdmanager incompatible with JDK 27) |
+| Physical device (sanity checks only) | Samsung Galaxy S21 `SM-G991B`, Android 15 (SDK 35), **NOT rooted** |
+
+## Analysis / attack toolchain
+
+| Tool | Version | Install route |
+| --- | --- | --- |
+| jadx | 1.5.7 | brew |
+| apktool | 3.0.3 | brew |
+| mitmproxy | 12.3.1 | brew |
+| frida / frida-tools | 17.27.6 / 14.13.2 | pip (venv) |
+| objection | 1.12.5 | pip (venv) |
+| androguard | 4.1.4 | pip (venv) |
+| mobsfscan | 1.2.0 | pip (venv) |
+| semgrep | 1.172.0 (registry rules as-of run date) | pip (venv) |
+| MobSF (full, docker) | NOT RUN — Docker not yet installed (author installing Docker Desktop) |
+| pandas / numpy / scipy / matplotlib | 3.1.1 / 2.5.5 / 1.18.1 / 3.11.2 | pip (venv) |
+
+> Exact pinned versions of every venv package: `results/raw/pip_freeze.txt`.
+
+## Target applications (commit hashes, cloned 2026-11-26, `--depth 1`)
+
+| App | Commit | Source |
+| --- | --- | --- |
+| Damn Vulnerable Bank | `5136c3484c704dc74e8837e324ac24b1452a1e31` | github.com/rewanthtammana/Damn-Vulnerable-Bank |
+| InsecureBankv2 | `3c8cc3a3ce45ed56d0f58f236b541b41f992e51f` | github.com/dineshshetty/Android-InsecureBankv2 |
+| AndroGoat | `77996f239587a8ed2691629777374b5f4a364589` | github.com/satishpatnayak/AndroGoat |
+| DIVA Android | `2bb63b531ba66c22563ac0911973389e2a0cb723` | github.com/payatu/diva-android |
+| OVAA | `e5d5a8baef62117d93b1314c1f6b30aefd38bd68` | github.com/oversecured/ovaa |
+| OWASP MASTG (UnCrackable L1–L3) | `c80a12abf2ece138fbd906e90c325ccca2754a4f` | github.com/OWASP/owasp-mastg |
+
+> Note: the plan listed `hacker-web-dev/Android-InsecureBankv2`; the canonical upstream
+> `dineshshetty/Android-InsecureBankv2` was used instead (same app, ~20 documented issues,
+> Python `AndroLabServer` backend). Recorded here for transparency.
+
+## Prebuilt artifacts shipped in repos (used for static-scan arm where noted)
+
+| App | Prebuilt APK present |
+| --- | --- |
+| Damn Vulnerable Bank | `apps/Damn-Vulnerable-Bank/dvba.apk` |
+| InsecureBankv2 | `apps/Android-InsecureBankv2/InsecureBankv2.apk` |

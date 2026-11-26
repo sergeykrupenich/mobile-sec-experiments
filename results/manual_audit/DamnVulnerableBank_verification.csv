@@ -1,0 +1,13 @@
+agent_finding_id,topic,item,masvs_domain,severity_agent,confidence_agent,title,evidence,verdict,minutes_spent,note
+DVB-01,Security,Network interaction,MASVS-NETWORK,high,high,Cleartext traffic permitted app-wide,AndroidManifest.xml:18; res/xml/network_security_config.xml,,,
+DVB-02,Security,Network interaction,MASVS-NETWORK,high,high,Trusts user-added CA certificates,res/xml/network_security_config.xml (trust-anchors certificates src=user),,,
+DVB-03,Security,Network interaction,MASVS-NETWORK,medium,high,No TLS certificate pinning,app/build.gradle (Volley default stack); no CertificatePinner/custom TrustManager in java/,,,
+DVB-04,Security,Handling tokens,MASVS-CRYPTO,high,high,Custom XOR cipher with hardcoded key,"java/.../EncryptDecrypt.java:6,11-18",,,
+DVB-05,Security,Local data storage,MASVS-STORAGE,high,high,JWT access token stored in plaintext SharedPreferences,java/.../Myprofile.java:37-38; ViewBeneficiary.java:105; ApproveBeneficiary.java:42,,,
+DVB-06,Security,Local data storage,MASVS-STORAGE,medium,high,Application backups enabled,AndroidManifest.xml:9 (android:allowBackup=true),,,
+DVB-07,Security,Access to user data,MASVS-PLATFORM,high,high,Sensitive money-transfer activity is exported,AndroidManifest.xml (.SendMoney android:exported=true),,,
+DVB-08,Security,Access to user data,MASVS-PLATFORM,medium,high,Balance activity is exported,AndroidManifest.xml (.ViewBalance android:exported=true),,,
+DVB-09,Security,Access to user data,MASVS-PLATFORM,medium,medium,WebView with JavaScript enabled over cleartext deep link,"java/.../CurrencyRates.java:24,34; AndroidManifest.xml (xe.com http scheme deep link)",,,
+DVB-10,Security,Local data storage,MASVS-STORAGE,low,medium,Debug logging left in production code,"java/.../MainActivity.java:79,83 (Log.d FRIDA CHECK ...)",,,
+DVB-11,Security,Network interaction,MASVS-STORAGE,low,medium,API base URL stored in SharedPreferences and concatenated into requests,java/.../Myprofile.java:40-43,,,
+DVB-R1,Resilience,RASP present but bypassable,MASVS-RESILIENCE,info,high,Root/emulator/anti-debug/anti-Frida checks present,java/.../MainActivity.java:55-84; EmulatorDetectortest.java; jni/frida-check.c; rootbeer dep,,,

@@ -1,0 +1,10 @@
+results/raw/
+*.apk
+*.keystore
+venv/
+__pycache__/
+.DS_Store
+ai/.env
+methodology_raw_confidential/
+apps/
+tools/gradle-dist/

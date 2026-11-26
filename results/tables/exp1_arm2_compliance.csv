@@ -1,0 +1,6 @@
+app,overall_compliance_pct,security_compliance_pct,achieved,target,n_rows,n_findings
+AndroGoat,31.9,13.3,87,273,34,26
+DIVA,26.4,20.0,72,273,34,17
+DamnVulnerableBank,39.6,20.0,108,273,34,12
+InsecureBankv2,25.3,0.0,69,273,34,18
+OVAA,31.9,6.7,87,273,34,16

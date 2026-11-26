@@ -1,0 +1,41 @@
+app,topic,achieved,target,compliance_pct
+AndroGoat,Code Quality,6,39,15.4
+AndroGoat,Architecture,18,45,40.0
+AndroGoat,Security,6,45,13.3
+AndroGoat,Data Storage,12,27,44.4
+AndroGoat,Error Handling,9,21,42.9
+AndroGoat,Testing,0,15,0.0
+AndroGoat,Support,3,36,8.3
+AndroGoat,Performance,33,45,73.3
+DIVA,Code Quality,6,39,15.4
+DIVA,Architecture,12,45,26.7
+DIVA,Security,9,45,20.0
+DIVA,Data Storage,9,27,33.3
+DIVA,Error Handling,3,21,14.3
+DIVA,Testing,0,15,0.0
+DIVA,Support,3,36,8.3
+DIVA,Performance,30,45,66.7
+DamnVulnerableBank,Code Quality,6,39,15.4
+DamnVulnerableBank,Architecture,18,45,40.0
+DamnVulnerableBank,Security,9,45,20.0
+DamnVulnerableBank,Data Storage,12,27,44.4
+DamnVulnerableBank,Error Handling,9,21,42.9
+DamnVulnerableBank,Testing,0,15,0.0
+DamnVulnerableBank,Support,15,36,41.7
+DamnVulnerableBank,Performance,39,45,86.7
+InsecureBankv2,Code Quality,9,39,23.1
+InsecureBankv2,Architecture,12,45,26.7
+InsecureBankv2,Security,0,45,0.0
+InsecureBankv2,Data Storage,9,27,33.3
+InsecureBankv2,Error Handling,0,21,0.0
+InsecureBankv2,Testing,0,15,0.0
+InsecureBankv2,Support,6,36,16.7
+InsecureBankv2,Performance,33,45,73.3
+OVAA,Code Quality,6,39,15.4
+OVAA,Architecture,27,45,60.0
+OVAA,Security,3,45,6.7
+OVAA,Data Storage,9,27,33.3
+OVAA,Error Handling,0,21,0.0
+OVAA,Testing,0,15,0.0
+OVAA,Support,6,36,16.7
+OVAA,Performance,36,45,80.0

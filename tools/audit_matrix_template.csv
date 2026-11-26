@@ -1,0 +1,35 @@
+topic,complexity,complexity_weight,item,importance,importance_weight,masvs_domain,criteria
+Code Quality,high,3,Adherence to code conventions,must,9,,Follows language/style conventions (e.g. Kotlin coding conventions)
+Code Quality,high,3,Development principles & best practices,must,9,,SOLID / KISS / DRY and clean-code adherence
+Code Quality,high,3,Architecture conformance,must,9,,Implementation matches the chosen project architecture and norms
+Code Quality,high,3,Codebase documentation,must,9,,Types/methods/functions documented (comments / IDE formats)
+Code Quality,high,3,Use of linters,good to have,3,,A linter is connected and configured for code-quality checks
+Architecture,middle,2,Project structure,must,9,,Correct file-structure grouping and organization
+Architecture,middle,2,Project architecture (modules/solutions),must,9,,Architecture fits project specifics (size/features/limits)
+Architecture,middle,2,Frameworks and dependencies,must,9,MASVS-CODE,Relevance/maintainability/redundancy of dependencies
+Architecture,middle,2,Navigation,must,9,,Quality of in-app navigation solution
+Architecture,middle,2,Reusable components,must,9,,Atomicity/reusability of parts (design system/services/tools)
+Security,high,3,Network interaction,must,9,MASVS-NETWORK,SSL/TLS config and transport-layer crypto/serialization of network data
+Security,high,3,Local data storage,must,9,MASVS-STORAGE,At-rest crypto/serialization of locally stored data
+Security,high,3,Handling tokens,must,9,MASVS-CRYPTO,Correct storage of keys/tokens (not in source/resources)
+Security,high,3,Access to user data,must,9,MASVS-PLATFORM,Screen-capture/clipboard handling where required
+Security,high,3,Permission requests,must,9,MASVS-PLATFORM,Correctness and necessity of requested permissions
+Data Storage,low,1,Type of storage,must,9,MASVS-STORAGE,Correct storage-type choice for current solutions/trends
+Data Storage,low,1,Resource support scheme,must,9,,Relevance of chosen architecture to support solutions / codegen
+Data Storage,low,1,Caching,must,9,,Caching applied to improve data handling
+Error Handling,low,1,Crashlytics,must,9,,A crash-analysis service is connected
+Error Handling,low,1,Error handling,must,9,,Mechanism for handling various errors and its coverage
+Error Handling,low,1,Logging,good to have,3,,Analytics/logging collection architecture
+Testing,low,1,Unit tests,must,9,,Unit tests cover the most stability-critical functions
+Testing,low,1,Snapshot tests,good to have,3,,Snapshot tests verify UI relevance
+Testing,low,1,UI tests,not required,0,,Test automation to reduce manual QA cost
+Testing,low,1,CI/CD automation,good to have,3,,Automated build/test/delivery
+Support,middle,2,Project documentation,must,9,,Functionality/integrations/onboarding materials documented
+Support,middle,2,Repository workflow,must,9,,Branching strategy / commit format / release policy described
+Support,middle,2,Codebase style docs,must,9,,Formatting rules differing from standards collected
+Support,middle,2,Templates,must,9,,Custom code templates for speed/uniformity
+Performance,high,3,Memory consumption,must,9,,Correct memory management on object create/delete
+Performance,high,3,Interface rendering speed,must,9,,FPS stability during operation
+Performance,high,3,Parallel execution,must,9,,Multithreading used to optimize execution
+Performance,high,3,Executable file size,must,9,,Practices to optimize artifact size
+Performance,high,3,Database operations efficiency,must,9,,Correct DB-query formulation for execution speed
