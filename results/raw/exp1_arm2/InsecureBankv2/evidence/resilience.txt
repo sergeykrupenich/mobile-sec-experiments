@@ -1,0 +1,12 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:52:        //	Display emulator status
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:53:        checkEmulatorStatus();
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:88:	private void checkEmulatorStatus() {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:89:		Boolean isEmulator = checkIfDeviceIsEmulator();
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:90:		if(isEmulator==true)
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:92:			Toasteroid.show(this, "Application running on Emulator", Toasteroid.STYLES.ERROR, Toasteroid.LENGTH_LONG);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:100:	private Boolean checkIfDeviceIsEmulator() {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:101:		if(Build.FINGERPRINT.startsWith("generic")
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:102:				|| Build.FINGERPRINT.startsWith("unknown")
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:104:				|| Build.MODEL.contains("Emulator")
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:117:        boolean isrooted = doesSuperuserApkExist("/system/app/Superuser.apk")||
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/main/java/com/android/insecurebankv2/PostLogin.java:119:        if(isrooted==true)

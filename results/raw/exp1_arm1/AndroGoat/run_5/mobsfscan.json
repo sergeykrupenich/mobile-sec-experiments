@@ -1,0 +1,586 @@
+{
+  "errors": [],
+  "mobsfscan_version": "1.2.0",
+  "results": {
+    "android_certificate_transparency": {
+      "metadata": {
+        "cwe": "CWE-295: Improper Certificate Validation",
+        "description": "This app does not enforce TLS Certificate Transparency which helps to detect SSL certificates that have been mistakenly issued by a certificate authority or maliciously acquired from an otherwise unimpeachable certificate authority.",
+        "masvs": "MSTG-NETWORK-4",
+        "owasp-mobile": "M3: Insecure Communication",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05g-Testing-Network-Communication.md#testing-custom-certificate-stores-and-certificate-pinning-mstg-network-4",
+        "severity": "INFO"
+      }
+    },
+    "android_kotlin_command_injection": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsOSCMDInjectionMain2Activity.kt",
+          "match_lines": [
+            23,
+            23
+          ],
+          "match_position": [
+            25,
+            55
+          ],
+          "match_string": "                val p = Runtime.getRuntime().exec(ip1)"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+        "description": "User controlled strings in exec() will result in command execution.",
+        "masvs": "MSTG-PLATFORM-2",
+        "owasp-mobile": "M7: Client Code Quality",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x04h-Testing-Code-Quality.md#injection-flaws-mstg-arch-2-and-mstg-platform-2",
+        "severity": "ERROR"
+      }
+    },
+    "android_kotlin_hardcoded": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt",
+          "match_lines": [
+            23,
+            23
+          ],
+          "match_position": [
+            9,
+            40
+          ],
+          "match_string": "        const val USERNAME = \"username\""
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt",
+          "match_lines": [
+            23,
+            23
+          ],
+          "match_position": [
+            19,
+            40
+          ],
+          "match_string": "        const val USERNAME = \"username\""
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-798: Use of Hard-coded Credentials",
+        "description": "Files may contain hardcoded sensitive information like usernames, passwords, keys etc.",
+        "masvs": "MSTG-STORAGE-14",
+        "owasp-mobile": "M9: Reverse Engineering",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#storing-a-key---example",
+        "severity": "WARNING"
+      }
+    },
+    "android_kotlin_logging": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/CloudServicesActivity.kt",
+          "match_lines": [
+            32,
+            32
+          ],
+          "match_position": [
+            13,
+            139
+          ],
+          "match_string": "            Log.d(\"[Info]\", \"Connected to AWS account using Access key \" + aws_access_key_id + \" and secret key \" + aws_secret_access_key)"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/DownloadInvoiceService.kt",
+          "match_lines": [
+            16,
+            16
+          ],
+          "match_position": [
+            9,
+            46
+          ],
+          "match_string": "        Log.i(\"DOWNLOAD\", \"Service onCreate\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/DownloadInvoiceService.kt",
+          "match_lines": [
+            21,
+            21
+          ],
+          "match_position": [
+            9,
+            44
+          ],
+          "match_string": "        Log.i(\"DOWNLOAD\", \"Service onBind\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/DownloadInvoiceService.kt",
+          "match_lines": [
+            26,
+            26
+          ],
+          "match_position": [
+            9,
+            57
+          ],
+          "match_string": "        Log.i(\"DOWNLOAD\", \"Invoice is being downloaded\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/DownloadInvoiceService.kt",
+          "match_lines": [
+            34,
+            34
+          ],
+          "match_position": [
+            9,
+            47
+          ],
+          "match_string": "        Log.i(\"DOWNLOAD\", \"Service onDestroy\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InsecureLoggingActivity.kt",
+          "match_lines": [
+            22,
+            22
+          ],
+          "match_position": [
+            13,
+            39
+          ],
+          "match_string": "            Log.i(\"Info:\", logMessage)"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InsecureLoggingActivity.kt",
+          "match_lines": [
+            23,
+            23
+          ],
+          "match_position": [
+            13,
+            43
+          ],
+          "match_string": "            System.out.println(logMessage)"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InsecureStorageSDCardActivity.kt",
+          "match_lines": [
+            37,
+            37
+          ],
+          "match_position": [
+            21,
+            74
+          ],
+          "match_string": "                    Log.i(\"Info\", \"Data saved to\"+ userinfo.absolutePath);"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InsecureStorageSQLiteActivity.kt",
+          "match_lines": [
+            21,
+            21
+          ],
+          "match_position": [
+            13,
+            84
+          ],
+          "match_string": "            Log.e(\"Error:\", \"Error occurred while creating database: ${e.message}\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InsecureStorageSQLiteActivity.kt",
+          "match_lines": [
+            39,
+            39
+          ],
+          "match_position": [
+            17,
+            97
+          ],
+          "match_string": "                Log.d(\"Error\", \"Error occurred when inserting data into database: ${e.message}\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InsecureStorageSQLiteActivity.kt",
+          "match_lines": [
+            48,
+            48
+          ],
+          "match_position": [
+            13,
+            32
+          ],
+          "match_string": "            Log.v(\"Query\", qry)"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/SQLinjectionActivity.kt",
+          "match_lines": [
+            40,
+            40
+          ],
+          "match_position": [
+            17,
+            53
+          ],
+          "match_string": "                Log.e(\"QueryResult\",strb.toString())"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/SQLinjectionActivity.kt",
+          "match_lines": [
+            42,
+            42
+          ],
+          "match_position": [
+            17,
+            86
+          ],
+          "match_string": "                Log.d(\"Error\", \"Error occurred when querying database: ${e.message}\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/SQLinjectionActivity.kt",
+          "match_lines": [
+            51,
+            51
+          ],
+          "match_position": [
+            13,
+            31
+          ],
+          "match_string": "            Log.v(\"Query\",qry)"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/TrafficActivity.kt",
+          "match_lines": [
+            91,
+            91
+          ],
+          "match_position": [
+            17,
+            64
+          ],
+          "match_string": "                Log.v(\"Response\", \"${response.body?.string()}\")"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+        "description": "The App logs information. Sensitive information should never be logged.",
+        "masvs": "MSTG-STORAGE-3",
+        "owasp-mobile": "M1: Improper Platform Usage",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#logs",
+        "severity": "INFO"
+      }
+    },
+    "android_kotlin_md5": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/AccessControlIssue1Activity.kt",
+          "match_lines": [
+            68,
+            68
+          ],
+          "match_position": [
+            18,
+            50
+          ],
+          "match_string": "        val md = MessageDigest.getInstance(\"MD5\").digest(pinValue.toByteArray()).joinToString(\"\") { \"%02x\".format(it) }"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+        "description": "MD5 is a weak hash known to have hash collisions.",
+        "masvs": "MSTG-CRYPTO-4",
+        "owasp-mobile": "M5: Insufficient Cryptography",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x04g-Testing-Cryptography.md#identifying-insecure-andor-deprecated-cryptographic-algorithms-mstg-crypto-4",
+        "severity": "WARNING"
+      }
+    },
+    "android_kotlin_sql_raw_query": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt",
+          "match_lines": [
+            51,
+            51
+          ],
+          "match_position": [
+            13,
+            37
+          ],
+          "match_string": "            db.execSQL(DROP_TBL_QRY)"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt",
+          "match_lines": [
+            52,
+            52
+          ],
+          "match_position": [
+            13,
+            39
+          ],
+          "match_string": "            db.execSQL(CREATE_TBL_QRY)"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt",
+          "match_lines": [
+            54,
+            54
+          ],
+          "match_position": [
+            13,
+            98
+          ],
+          "match_string": "            db.execSQL(\"INSERT INTO $TABLE ($USERNAME, $PIN) VALUES ('AndroGoat', 'AndroGoat');\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt",
+          "match_lines": [
+            55,
+            55
+          ],
+          "match_position": [
+            13,
+            88
+          ],
+          "match_string": "            db.execSQL(\"INSERT INTO $TABLE ($USERNAME, $PIN) VALUES ('root', 'toor');\")"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt",
+          "match_lines": [
+            56,
+            56
+          ],
+          "match_position": [
+            13,
+            90
+          ],
+          "match_string": "            db.execSQL(\"INSERT INTO $TABLE ($USERNAME, $PIN) VALUES ('Admin', 'Admin');\")"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+        "description": "App uses SQLite Database and execute raw SQL query. Untrusted user input in raw SQL queries can cause SQL Injection. Also sensitive information should be encrypted and written to the database.",
+        "masvs": "MSTG-PLATFORM-2",
+        "owasp-mobile": "M7: Client Code Quality",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x04h-Testing-Code-Quality.md#injection-flaws-mstg-arch-2-and-mstg-platform-2",
+        "severity": "WARNING"
+      }
+    },
+    "android_kotlin_webview_allow_file_from_url": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsWebViewURLActivity.kt",
+          "match_lines": [
+            23,
+            23
+          ],
+          "match_position": [
+            13,
+            63
+          ],
+          "match_string": "            webViewSettings.allowFileAccessFromFileURLs = true"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsWebViewURLActivity.kt",
+          "match_lines": [
+            24,
+            24
+          ],
+          "match_position": [
+            13,
+            68
+          ],
+          "match_string": "            webViewSettings.allowUniversalAccessFromFileURLs = true"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-200: Information Exposure",
+        "description": "Ensure that user controlled URLs never reaches the Webview. Enabling file access from URLs in WebView can leak sensitive information from the file system.",
+        "masvs": "MSTG-PLATFORM-7",
+        "owasp-mobile": "M1: Improper Platform Usage",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#static-analysis-6",
+        "severity": "WARNING"
+      }
+    },
+    "android_kotlin_webview_set_allow_file_access": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsWebViewURLActivity.kt",
+          "match_lines": [
+            21,
+            21
+          ],
+          "match_position": [
+            13,
+            49
+          ],
+          "match_string": "            webViewSettings.allowFileAccess=true;"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-73: External Control of File Name or Path",
+        "description": "WebView File System Access is enabled. An attacker able to inject script into a WebView, could exploit the opportunity to access local resources.",
+        "masvs": "MSTG-PLATFORM-6",
+        "owasp-mobile": "M7: Client Code Quality",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05h-Testing-Platform-Interaction.md/#testing-webview-protocol-handlers-mstg-platform-6",
+        "severity": "WARNING"
+      }
+    },
+    "android_layout_sensitive_input_keyboard_cache": {
+      "files": [
+        {
+          "file_path": "apps/AndroGoat/app/src/main/res/layout/activity_access_control_issue1.xml",
+          "match_lines": [
+            1,
+            1
+          ],
+          "match_position": [
+            1,
+            1
+          ],
+          "match_string": "sensitive EditText without protected inputType"
+        },
+        {
+          "file_path": "apps/AndroGoat/app/src/main/res/layout/activity_access_verify_pin.xml",
+          "match_lines": [
+            1,
+            1
+          ],
+          "match_position": [
+            1,
+            1
+          ],
+          "match_string": "sensitive EditText without protected inputType"
+        }
+      ],
+      "metadata": {
+        "cwe": "cwe-524",
+        "description": "A sensitive input field is configured without a password input type or textNoSuggestions. Disable suggestions for sensitive input to reduce exposure through keyboard learning and suggestion history.",
+        "masvs": "storage-5",
+        "owasp-mobile": "m1",
+        "reference": "https://mas.owasp.org/MASTG/tests/android/MASVS-STORAGE/MASTG-TEST-0005/",
+        "severity": "WARNING"
+      }
+    },
+    "android_manifest_allow_backup": {
+      "files": [
+        {
+          "file_path": "apps/AndroGoat/app/src/main/AndroidManifest.xml",
+          "match_lines": [
+            1,
+            1
+          ],
+          "match_position": [
+            1,
+            1
+          ],
+          "match_string": "android:allowBackup=true"
+        }
+      ],
+      "metadata": {
+        "cwe": "cwe-921",
+        "description": "This flag allows anyone to backup your application data via adb. It allows users who have enabled USB debugging to copy application data off of the device.",
+        "masvs": "storage-8",
+        "owasp-mobile": "m1",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#static-analysis-7",
+        "severity": "WARNING"
+      }
+    },
+    "android_manifest_base_config_cleartext": {
+      "files": [
+        {
+          "file_path": "apps/AndroGoat/app/src/main/res/xml/network_security_config.xml",
+          "match_lines": [
+            1,
+            1
+          ],
+          "match_position": [
+            1,
+            1
+          ],
+          "match_string": "base_config: cleartextTrafficPermitted=true"
+        }
+      ],
+      "metadata": {
+        "cwe": "cwe-319",
+        "description": "App allows clear text HTTP communication. Disable this for production endpoints.",
+        "masvs": "network-1",
+        "owasp-mobile": "m3",
+        "reference": "https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05g-Testing-Network-Communication.md#testing-for-cleartext-traffic",
+        "severity": "ERROR"
+      }
+    },
+    "android_manifest_base_config_trust_user_certs": {
+      "files": [
+        {
+          "file_path": "apps/AndroGoat/app/src/main/res/xml/network_security_config.xml",
+          "match_lines": [
+            1,
+            1
+          ],
+          "match_position": [
+            1,
+            1
+          ],
+          "match_string": "base_config: certificate src=user"
+        }
+      ],
+      "metadata": {
+        "cwe": "cwe-295",
+        "description": "The network security base configuration trusts any certificate installed by the user. This can help increase the risk of MITM attacks.",
+        "masvs": "network-3",
+        "owasp-mobile": "m3",
+        "reference": "https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05g-Testing-Network-Communication.md#analyzing-custom-trust-anchors",
+        "severity": "ERROR"
+      }
+    },
+    "android_prevent_screenshot": {
+      "metadata": {
+        "cwe": "CWE-200: Information Exposure",
+        "description": "This app does not have capabilities to prevent against Screenshots from Recent Task History/ Now On Tap etc.",
+        "masvs": "MSTG-STORAGE-9",
+        "owasp-mobile": "M2: Insecure Data Storage",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#finding-sensitive-information-in-auto-generated-screenshots-mstg-storage-9",
+        "severity": "INFO"
+      }
+    },
+    "android_safetynet": {
+      "metadata": {
+        "cwe": "CWE-353: Missing Support for Integrity Check",
+        "description": "This app does not uses SafetyNet Attestation API that provides cryptographically-signed attestation, assessing the device's integrity. This check helps to ensure that the servers are interacting with the genuine app running on a genuine Android device.",
+        "masvs": "MSTG-RESILIENCE-1",
+        "owasp-mobile": "M8: Code Tampering",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05j-Testing-Resiliency-Against-Reverse-Engineering.md#testing-root-detection-mstg-resilience-1",
+        "severity": "INFO"
+      }
+    },
+    "android_tapjacking": {
+      "metadata": {
+        "cwe": "CWE-200: Information Exposure",
+        "description": "This app does not have capabilities to prevent tapjacking attacks.",
+        "masvs": "MSTG-PLATFORM-9",
+        "owasp-mobile": "M1: Improper Platform Usage",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#testing-for-overlay-attacks-mstg-platform-9",
+        "severity": "INFO"
+      }
+    },
+    "android_task_hijacking2": {
+      "files": [
+        {
+          "file_path": "apps/AndroGoat/app/src/main/AndroidManifest.xml",
+          "match_lines": [
+            1,
+            1
+          ],
+          "match_position": [
+            1,
+            1
+          ],
+          "match_string": "Activity exported, targetSdk<29 and launchMode != singleInstance or taskAffinity is not empty"
+        }
+      ],
+      "metadata": {
+        "cwe": "cwe-1021",
+        "description": "Activity is found to be vulnerable to StrandHogg 2.0 task hijacking vulnerability. When vulnerable, it is possible for other applications to place a malicious activity on top of the activity stack of the vulnerable application. This makes the application an easy target for phishing attacks. The vulnerability can be remediated by setting the launch mode attribute to \"singleInstance\" and by setting an empty taskAffinity (taskAffinity=\"\"). You can also update the target SDK version (26) of the app to 29 or higher to fix this issue at platform level.",
+        "masvs": "platform-1",
+        "owasp-mobile": "m1",
+        "reference": "https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05a-Platform-Overview.md",
+        "severity": "ERROR"
+      }
+    }
+  }
+}

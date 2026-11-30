@@ -1,0 +1,23 @@
+{
+  "ts": 1795702631.293338,
+  "url": "http://127.0.0.1:3000/api/user/register",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body_plaintext": {
+    "username": "admin_exp2",
+    "password": "Admin#Pw!"
+  },
+  "body_on_wire": "{\"enc_data\": \"Gk8UCQwcCQAABFhTTkUACQwTBzECGR1TWEVORREMEgkeARUFT1taSy8DDAQPWTkZRkMQ\"}",
+  "http_status": 200,
+  "response_on_wire": "{\"enc_data\":\"Gk8SDggaEhJPWwFLDQgFCENAW15XTU8MHxodBgYIQ0BLPRICDgQJGkwaTU8FGx0PRVsWQxcMHRQACgRYU0w0FA4ECRpMGhw=\"}",
+  "response_decrypted": {
+    "status": {
+      "code": 200,
+      "message": "Success"
+    },
+    "data": {
+      "message": "Sucess"
+    }
+  }
+}

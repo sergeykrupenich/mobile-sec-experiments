@@ -1,0 +1,5 @@
+on_wire enc_data:
+Gk8SDggaEhJPWwFLDQgFCENAW15XTU8MHxodBgYIQ0BLPRICDgQJGkwaTU8FGx0PRVsWQxcMHRQACgRYU0w0FA4ECRpMGhw=
+
+recovered plaintext (XOR key 'amazing'):
+{"status":{"code":200,"message":"Success"},"data":{"message":"Sucess"}}

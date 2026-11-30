@@ -1,0 +1,2 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt:3:import android.content.ContentProvider
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/ContentProviderActivity.kt:16:class ContentProviderActivity : ContentProvider() {

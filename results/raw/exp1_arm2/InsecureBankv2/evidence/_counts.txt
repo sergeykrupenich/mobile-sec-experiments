@@ -1,0 +1,7 @@
+manifest_flags=      19
+crypto=      10
+storage=      37
+secrets=     103
+webview=      14
+logging=      39
+resilience=      12

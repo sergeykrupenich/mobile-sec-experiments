@@ -1,0 +1,24 @@
+[15:53:50.732] Loading script tools/frida/mitm_hostrewrite.py
+[15:53:50.732] HTTP(S) proxy listening at *:8080.
+[15:54:12.959][127.0.0.1:52659] client connect
+[15:54:12.964][127.0.0.1:52659] server connect 127.0.0.1:3000
+127.0.0.1:52659: GET http://127.0.0.1:3000/api/health/check
+    User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_arm64 Build/RSR1.240422.006)
+    Host: 127.0.0.1:3000
+    Connection: Keep-Alive
+    Accept-Encoding: gzip
+
+ << 200 OK 111b
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: 111
+    ETag: W/"6f-SpY6HRmIbMhRBTsyo2Wkd+oCFN4"
+    Date: Thu, 26 Nov 2026 14:54:13 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+
+    {
+        "enc_data": "Gk8SDggaEhJPWwFLDQgFCENAW15XTU8MHxodBgYIQ0BLPRICDgQJGkwaTU8FGx0PRVsWQxcMHRQACgRYU0w0FA4ECRpMGhw="
+    }
+
+[15:54:19.021][127.0.0.1:52659] server disconnect 127.0.0.1:3000

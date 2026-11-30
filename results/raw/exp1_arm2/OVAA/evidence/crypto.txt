@@ -1,0 +1,4 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java:23:        preferences = context.getSharedPreferences("login_data", Context.MODE_PRIVATE);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/WeakCrypto.java:6:import javax.crypto.spec.SecretKeySpec;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/WeakCrypto.java:16:            SecretKeySpec secretKeySpec = new SecretKeySpec(KEY.getBytes(), "AES");
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/WeakCrypto.java:17:            Cipher instance = Cipher.getInstance("AES");

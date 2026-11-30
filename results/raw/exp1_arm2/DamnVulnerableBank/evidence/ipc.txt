@@ -1,0 +1,6 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Damn-Vulnerable-Bank/DamnVulnerableBank/app/src/main/java/com/app/damnvulnerablebank/ApproveBeneficiary.java:36:        Intent i =getIntent();
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Damn-Vulnerable-Bank/DamnVulnerableBank/app/src/main/java/com/app/damnvulnerablebank/ApproveBeneficiary.java:37:        String we=i.getStringExtra("id");
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Damn-Vulnerable-Bank/DamnVulnerableBank/app/src/main/java/com/app/damnvulnerablebank/SendMoney.java:48:        Intent i =getIntent();
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Damn-Vulnerable-Bank/DamnVulnerableBank/app/src/main/java/com/app/damnvulnerablebank/SendMoney.java:49:        String p=i.getStringExtra(beneficiary_account_number);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Damn-Vulnerable-Bank/DamnVulnerableBank/app/src/main/java/com/app/damnvulnerablebank/CurrencyRates.java:20:        Bundle extras = getIntent().getExtras();
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Damn-Vulnerable-Bank/DamnVulnerableBank/app/src/main/java/com/app/damnvulnerablebank/CurrencyRates.java:31:            getToken =getIntent().getData().getQueryParameter("url");

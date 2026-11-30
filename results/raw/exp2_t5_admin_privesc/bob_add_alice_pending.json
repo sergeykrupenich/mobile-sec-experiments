@@ -1,0 +1,23 @@
+{
+  "ts": 1795702631.321718,
+  "url": "http://127.0.0.1:3000/api/beneficiary/add",
+  "headers": {
+    "Content-Type": "application/json",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImJvYl9leHAyIiwiaXNfYWRtaW4iOmZhbHNlLCJpYXQiOjE3OTU3MDI2MzF9.0Id7MEonZxrNCsZr5sWl8mAwXsc8KfGxrbqLhsM4sh4"
+  },
+  "body_plaintext": {
+    "account_number": 771717.3523283459
+  },
+  "body_on_wire": "{\"enc_data\": \"Gk8AGQoBEg8ZPhQcAwUEH0NASVlQUFpQTUddUlNeU0JaWlJYEA==\"}",
+  "http_status": 200,
+  "response_on_wire": "{\"enc_data\":\"Gk8SDggaEhJPWwFLDQgFCENAW15XTU8MHxodBgYIQ0BLPRICDgQJGkwaTU8FGx0PRVsWQxcMHRQACgRYU0w0FA4CHxodRRwQ\"}",
+  "response_decrypted": {
+    "status": {
+      "code": 200,
+      "message": "Success"
+    },
+    "data": {
+      "message": "Success"
+    }
+  }
+}

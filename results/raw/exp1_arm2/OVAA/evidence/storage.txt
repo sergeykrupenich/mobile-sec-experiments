@@ -1,0 +1,5 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/providers/TheftOverwriteProvider.java:48:        File file = new File(Environment.getExternalStorageDirectory(), uri.getLastPathSegment());
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java:4:import android.content.SharedPreferences;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java:18:    private final SharedPreferences preferences;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java:19:    private final SharedPreferences.Editor editor;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java:23:        preferences = context.getSharedPreferences("login_data", Context.MODE_PRIVATE);

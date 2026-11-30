@@ -1,0 +1,59 @@
+[15:19:18.105] HTTP(S) proxy listening at *:8080.
+[15:19:26.169][127.0.0.1:65074] client connect
+[15:19:26.268][127.0.0.1:65074] server connect www.google.com:443 (142.251.155.119:443)
+[15:19:26.752][127.0.0.1:65074] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[15:19:26.755][127.0.0.1:65074] client disconnect
+[15:19:26.755][127.0.0.1:65074] server disconnect www.google.com:443 (142.251.155.119:443)
+[15:19:58.443][127.0.0.1:65138] client connect
+[15:19:58.515][127.0.0.1:65138] server connect android.clients.google.com:443 (172.217.171.110:443)
+[15:19:58.992][127.0.0.1:65138] Client TLS handshake failed. The client does not trust the proxy's certificate for android.clients.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[15:19:58.992][127.0.0.1:65138] client disconnect
+[15:19:58.992][127.0.0.1:65138] server disconnect android.clients.google.com:443 (172.217.171.110:443)
+[15:51:25.665][127.0.0.1:52324] client connect
+[15:51:25.742][127.0.0.1:52324] server connect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:26.212][127.0.0.1:52324] Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[15:51:26.213][127.0.0.1:52324] client disconnect
+[15:51:26.213][127.0.0.1:52324] server disconnect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:26.215][127.0.0.1:52327] client connect
+[15:51:26.240][127.0.0.1:52327] server connect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:26.766][127.0.0.1:52327] Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[15:51:26.767][127.0.0.1:52327] client disconnect
+[15:51:26.768][127.0.0.1:52327] server disconnect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:26.783][127.0.0.1:52329] client connect
+[15:51:26.818][127.0.0.1:52329] server connect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:27.353][127.0.0.1:52329] Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[15:51:27.354][127.0.0.1:52329] client disconnect
+[15:51:27.354][127.0.0.1:52329] server disconnect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:27.365][127.0.0.1:52334] client connect
+[15:51:27.397][127.0.0.1:52334] server connect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:27.957][127.0.0.1:52334] Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[15:51:27.958][127.0.0.1:52336] client connect
+[15:51:27.958][127.0.0.1:52334] client disconnect
+[15:51:27.958][127.0.0.1:52334] server disconnect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:27.986][127.0.0.1:52336] server connect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:28.022][127.0.0.1:52336] Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[15:51:28.022][127.0.0.1:52336] client disconnect
+[15:51:28.022][127.0.0.1:52336] server disconnect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:28.027][127.0.0.1:52338] client connect
+[15:51:28.059][127.0.0.1:52338] server connect www.gstatic.com:443 (142.251.156.120:443)
+[15:51:28.566][127.0.0.1:52338] Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[15:51:28.566][127.0.0.1:52338] client disconnect
+[15:51:28.566][127.0.0.1:52338] server disconnect www.gstatic.com:443 (142.251.156.120:443)
+[15:52:16.332][127.0.0.1:52414] client connect
+[15:52:18.837][127.0.0.1:52414] client disconnect
+[15:52:18.839][127.0.0.1:52414] error establishing server connection: client disconnected
+127.0.0.1:52414: GET http://10.0.2.2:3000/api/health/check
+    User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_arm64 Build/RSR1.240422.006)
+    Host: 10.0.2.2:3000
+    Connection: Keep-Alive
+    Accept-Encoding: gzip
+ << client disconnected
+[15:52:18.852][127.0.0.1:52419] client connect
+[15:52:23.854][127.0.0.1:52419] client disconnect
+[15:52:23.855][127.0.0.1:52419] error establishing server connection: client disconnected
+127.0.0.1:52419: GET http://10.0.2.2:3000/api/health/check
+    User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; sdk_gphone_arm64 Build/RSR1.240422.006)
+    Host: 10.0.2.2:3000
+    Connection: Keep-Alive
+    Accept-Encoding: gzip
+ << client disconnected

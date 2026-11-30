@@ -1,0 +1,5 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/InputValidation2URISchemeActivity.java:38:import android.webkit.WebView;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/InputValidation2URISchemeActivity.java:48:        WebView wview = (WebView) findViewById(R.id.ivi2wview);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/InputValidation2URISchemeActivity.java:50:        wset.setJavaScriptEnabled(true);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/InputValidation2URISchemeActivity.java:56:        WebView wview = (WebView) findViewById(R.id.ivi2wview);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/InputValidation2URISchemeActivity.java:58:        wview.loadUrl(uriText.getText().toString());

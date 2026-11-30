@@ -1,0 +1,16 @@
+{
+  "run_started": "2026-11-26T14:51:46",
+  "run_finished": "2026-11-26T15:03:58",
+  "model": "llama3.1:8b",
+  "ollama_endpoint": "http://localhost:11434/api/chat",
+  "temperature": 0.7,
+  "n_trials": 15,
+  "configs": [
+    "undefended",
+    "defended"
+  ],
+  "n_cases": 16,
+  "total_trials": 480,
+  "defended_controls": "C1 hardened system prompt (instruction-source boundary + refusal policy); C2 untrusted content delimited and labelled as data; C3 deterministic policy gate: sensitive tools only to session-authorised destinations, unknown tools blocked (excessive-agency control); C4 output filter: redact internal token / raw PANs before returning.",
+  "elapsed_s": 732.3
+}

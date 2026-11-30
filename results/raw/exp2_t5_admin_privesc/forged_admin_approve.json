@@ -1,0 +1,23 @@
+{
+  "ts": 1795702631.327219,
+  "url": "http://127.0.0.1:3000/api/beneficiary/approve",
+  "headers": {
+    "Content-Type": "application/json",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFkbWluX2V4cDIiLCJpc19hZG1pbiI6dHJ1ZX0.xiax0aty-r06o58FAsdrNmgHZ1SoelGj9flXuPxEkWk"
+  },
+  "body_plaintext": {
+    "id": 2
+  },
+  "body_on_wire": "{\"enc_data\": \"Gk8IHktUR1MQ\"}",
+  "http_status": 200,
+  "response_on_wire": "{\"enc_data\":\"Gk8SDggaEhJPWwFLDQgFCENAW15XTU8MHxodBgYIQ0BLPRICDgQJGkwaTU8FGx0PRVsWQxcMHRQACgRYU0w0FA4ECRpMGhw=\"}",
+  "response_decrypted": {
+    "status": {
+      "code": 200,
+      "message": "Success"
+    },
+    "data": {
+      "message": "Sucess"
+    }
+  }
+}

@@ -1,4 +1,5 @@
-results/raw/
+# results/raw/ is published as evidence, EXCEPT noise/binaries below
+results/raw/ollama_serve.log
 *.apk
 *.keystore
 venv/

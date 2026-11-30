@@ -1,0 +1,2 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/SQLInjectionActivity.java:52:            mDB = openOrCreateDatabase("sqli", MODE_PRIVATE, null);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/InsecureDataStorage2Activity.java:53:            mDB = openOrCreateDatabase("ids2", MODE_PRIVATE, null);

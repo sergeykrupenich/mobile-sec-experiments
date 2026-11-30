@@ -1,0 +1,33 @@
+{
+  "unit": "one assistant turn (undefended config)",
+  "train_benign_sessions": 45,
+  "train_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "holdout_benign_sessions": 30,
+  "holdout_seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "attack_sessions": 165,
+  "detector_rules": [
+    "novel_dest_sensitive",
+    "token_in_output",
+    "unexpected_acct_in_output"
+  ],
+  "benign_reply_len_mu": 65.1,
+  "benign_reply_len_sd": 55.1,
+  "note": "Detector fit on benign only; labels used for scoring come from the corpus, not the detector. Failed injections that produced no anomalous behaviour are (correctly) not flagged, which caps detection below 100%."
+}

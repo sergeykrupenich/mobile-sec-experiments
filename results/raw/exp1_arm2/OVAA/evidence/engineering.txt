@@ -1,0 +1,16 @@
+## test dirs
+## test files count
+       0
+## linter config
+## gradle deps
+plugins {
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'androidx.core:core:1.19.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.2'
+    implementation 'com.google.code.gson:gson:2.14.0'
+    implementation 'commons-io:commons-io:2.22.0'
+    implementation 'com.squareup.retrofit2:retrofit:3.0.0'
+    implementation 'com.squareup.retrofit2:converter-gson:3.0.0'
+## source file counts
+kt=       0 java=      20
+## module/arch dirs

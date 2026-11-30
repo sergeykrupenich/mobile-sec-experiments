@@ -1,0 +1,108 @@
+{
+  "DamnVulnerableBank": {
+    "confirmed": 11,
+    "rejected": 1,
+    "precision_pct": 91.7,
+    "gt_total": 9,
+    "agent_covered": 9,
+    "agent_recall_pct": 100.0,
+    "scanner_covered": 7,
+    "scanner_recall_pct": 77.8,
+    "agent_f1_pct": 95.7,
+    "expert_minutes": 142.5,
+    "scanner_seconds": 10.92,
+    "confirmed_beyond_documented": [
+      "DVB-01",
+      "DVB-02",
+      "DVB-05",
+      "DVB-06"
+    ]
+  },
+  "InsecureBankv2": {
+    "confirmed": 16,
+    "rejected": 2,
+    "precision_pct": 88.9,
+    "gt_total": 25,
+    "agent_covered": 14,
+    "agent_recall_pct": 56.0,
+    "scanner_covered": 9,
+    "scanner_recall_pct": 36.0,
+    "agent_f1_pct": 68.7,
+    "expert_minutes": 215.0,
+    "scanner_seconds": 10.63,
+    "confirmed_beyond_documented": [
+      "IB2-06",
+      "IB2-15"
+    ]
+  },
+  "OVAA": {
+    "confirmed": 16,
+    "rejected": 0,
+    "precision_pct": 100.0,
+    "gt_total": 18,
+    "agent_covered": 14,
+    "agent_recall_pct": 77.8,
+    "scanner_covered": 9,
+    "scanner_recall_pct": 50.0,
+    "agent_f1_pct": 87.5,
+    "expert_minutes": 120.0,
+    "scanner_seconds": 10.36,
+    "confirmed_beyond_documented": [
+      "OVAA-01",
+      "OVAA-05",
+      "OVAA-06",
+      "OVAA-15"
+    ]
+  },
+  "DIVA": {
+    "confirmed": 17,
+    "rejected": 0,
+    "precision_pct": 100.0,
+    "gt_total": 13,
+    "agent_covered": 13,
+    "agent_recall_pct": 100.0,
+    "scanner_covered": 4,
+    "scanner_recall_pct": 30.8,
+    "agent_f1_pct": 100.0,
+    "expert_minutes": 110.5,
+    "scanner_seconds": 11.22,
+    "confirmed_beyond_documented": [
+      "DIVA-03",
+      "DIVA-14",
+      "DIVA-15",
+      "DIVA-17"
+    ]
+  },
+  "AndroGoat": {
+    "confirmed": 26,
+    "rejected": 0,
+    "precision_pct": 100.0,
+    "gt_total": 33,
+    "agent_covered": 29,
+    "agent_recall_pct": 87.9,
+    "scanner_covered": 13,
+    "scanner_recall_pct": 39.4,
+    "agent_f1_pct": 93.6,
+    "expert_minutes": 172.5,
+    "scanner_seconds": 10.83,
+    "confirmed_beyond_documented": [
+      "AG-18",
+      "AG-23",
+      "AG-25"
+    ]
+  },
+  "OVERALL": {
+    "confirmed": 86,
+    "rejected": 3,
+    "precision_pct": 96.6,
+    "gt_total": 98,
+    "agent_covered": 79,
+    "agent_recall_pct": 80.6,
+    "scanner_covered": 42,
+    "scanner_recall_pct": 42.9,
+    "agent_f1_pct": 87.9,
+    "expert_minutes": 760.5,
+    "scanner_seconds": 53.96,
+    "confirmed_beyond_documented_total": 17
+  }
+}

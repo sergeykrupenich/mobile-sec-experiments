@@ -1,0 +1,21 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/MainActivity.kt:19:        val emulatorButton = findViewById<Button>(R.id.EmulatorButton)
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/MainActivity.kt:20:        emulatorButton.setOnClickListener {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/MainActivity.kt:21:            startActivity(Intent(this, EmulatorDetectionActivity::class.java))
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/TrafficActivity.kt:80:                val pinner1 = CertificatePinner.Builder()
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/TrafficActivity.kt:85:                val client = OkHttpClient.Builder().certificatePinner(pinner1).build()
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/RootDetectionActivity.kt:21:            if(isRooted())// || isRooted1())
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/RootDetectionActivity.kt:41:    fun isRooted():Boolean{
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/RootDetectionActivity.kt:44:        "/system/bin/failsafe/su", "/data/local/su", "/su/bin/su", "re.robv.android.xposed.installer-1.apk","/data/app/eu.chainfire.supersu-1/base.apk");
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/RootDetectionActivity.kt:56:    fun isRooted1():Boolean{
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:9:class EmulatorDetectionActivity : AppCompatActivity() {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:13:        setContentView(R.layout.activity_emulator_detection)
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:15:        val emuButton = findViewById<Button>(R.id.EmulatorCheck)
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:17:        builder.setTitle("Emulator Detection")
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:19:            if (isEmulator()) {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:20:                builder.setMessage("This device is an Emulator")
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:21:                Toast.makeText(applicationContext, "This device is an Emulator", Toast.LENGTH_LONG).show()
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:23:                builder.setMessage("This device is not an Emulator")
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:24:                Toast.makeText(applicationContext, "This device is not an Emulator", Toast.LENGTH_LONG).show()
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:34:    private fun isEmulator(): Boolean {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:35:        val buildDetails = (Build.FINGERPRINT + Build.DEVICE + Build.MODEL + Build.BRAND + Build.PRODUCT + Build.MANUFACTURER + Build.HARDWARE).toLowerCase()
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/EmulatorDetectionActivity.kt:38:                || buildDetails.contains("emulator")

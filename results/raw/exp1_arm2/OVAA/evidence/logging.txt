@@ -1,0 +1,1 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/LoginActivity.java:60:        Log.d("ovaa", "Processing " + loginData);

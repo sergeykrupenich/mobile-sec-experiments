@@ -1,0 +1,19 @@
+5:    <uses-permission android:name="android.permission.INTERNET" />
+6:    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+7:    <uses-permission android:name="android.permission.SEND_SMS" />
+13:    <uses-permission android:name="android.permission.USE_CREDENTIALS" /> <!-- To retrieve the account name (email) as part of sign-in: -->
+14:    <uses-permission android:name="android.permission.GET_ACCOUNTS" /> <!-- To auto-complete the email text field in the login form with the user's emails -->
+15:    <uses-permission android:name="android.permission.READ_PROFILE" />
+16:    <uses-permission android:name="android.permission.READ_CONTACTS" />
+18:    <android:uses-permission android:name="android.permission.READ_PHONE_STATE" />
+19:    <android:uses-permission
+22:    <android:uses-permission android:name="android.permission.READ_CALL_LOG" />
+25:        android:allowBackup="true"
+51:            android:exported="true"
+60:            android:exported="true"
+65:            android:exported="true"
+69:        <provider
+72:            android:exported="true" >
+75:        <receiver
+77:            android:exported="true" >
+86:            android:exported="true"

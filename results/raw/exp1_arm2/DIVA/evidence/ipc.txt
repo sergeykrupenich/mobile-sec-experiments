@@ -1,0 +1,3 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/APICreds2Activity.java:53:        Intent i = getIntent();
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/NotesProvider.java:34:import android.content.ContentProvider;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/main/java/jakhar/aseem/diva/NotesProvider.java:50:public class NotesProvider extends ContentProvider {

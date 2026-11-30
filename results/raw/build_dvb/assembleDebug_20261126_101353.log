@@ -1,0 +1,5 @@
+JAVA_HOME=/opt/homebrew/opt/openjdk@17
+Error: Could not find or load main class org.gradle.wrapper.GradleWrapperMain
+Caused by: java.lang.ClassNotFoundException: org.gradle.wrapper.GradleWrapperMain
+=== BUILD rc=1 ===
+ls: app/build/outputs/apk/debug/: No such file or directory

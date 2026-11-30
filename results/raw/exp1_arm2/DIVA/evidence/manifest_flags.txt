@@ -1,0 +1,6 @@
+5:    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+6:    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+7:    <uses-permission android:name="android.permission.INTERNET" />
+10:        android:allowBackup="true"
+84:        <provider
+88:            android:exported="true" >

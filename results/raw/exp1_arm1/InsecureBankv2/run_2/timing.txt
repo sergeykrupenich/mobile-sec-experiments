@@ -1,0 +1,1 @@
+mobsfscan_s=5.21 semgrep_s=5.12

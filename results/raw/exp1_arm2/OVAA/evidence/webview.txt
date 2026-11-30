@@ -1,0 +1,11 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:5:import android.webkit.WebView;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:6:import android.webkit.WebViewClient;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:12:public class WebViewActivity extends AppCompatActivity {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:18:        WebView webView = findViewById(R.id.webview);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:19:        setupWebView(webView);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:20:        webView.loadUrl(getIntent().getStringExtra("url"));
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:23:    private void setupWebView(WebView webView) {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:25:        webView.setWebViewClient(new WebViewClient());
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:26:        webView.getSettings().setJavaScriptEnabled(true);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:27:        webView.getSettings().setAllowFileAccessFromFileURLs(true);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/DeeplinkActivity.java:51:                        Intent i = new Intent(this, WebViewActivity.class);

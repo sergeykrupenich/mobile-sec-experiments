@@ -1,0 +1,8 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/providers/TheftOverwriteProvider.java:3:import android.content.ContentProvider;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/providers/TheftOverwriteProvider.java:15:public class TheftOverwriteProvider extends ContentProvider {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/providers/CredentialsProvider.java:3:import android.content.ContentProvider;
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/providers/CredentialsProvider.java:12:public class CredentialsProvider extends ContentProvider {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/MainActivity.java:47:                sendBroadcast(i);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/LoginActivity.java:78:        @SuppressLint("UnsafeIntentLaunch") Intent redirectIntent = IntentCompat.getParcelableExtra(getIntent(), INTENT_REDIRECT_KEY, Intent.class);
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java:20:        webView.loadUrl(getIntent().getStringExtra("url"));
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/DeeplinkActivity.java:21:        Intent intent = getIntent();

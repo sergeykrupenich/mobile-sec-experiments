@@ -1,0 +1,13 @@
+## test dirs
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/Android-InsecureBankv2/InsecureBankv2/app/src/androidTest
+## test files count
+       1
+## linter config
+## gradle deps
+apply plugin: 'com.android.application'
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation 'com.google.android.gms:play-services:7.5.0'
+    implementation 'com.github.marcohc:Toasteroid:2.1.4'
+## source file counts
+kt=       0 java=      13
+## module/arch dirs

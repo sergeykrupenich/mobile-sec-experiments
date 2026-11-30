@@ -1,0 +1,4 @@
+11-26 15:31:30.433   529   639 W RuleEvaluation: Integrity rule files are not available.
+11-26 15:31:30.435   529   597 I PackageManager: Integrity check passed for file:///data/app/vmdl1888127581.tmp
+11-26 15:31:34.287  8390  8390 D RASP    : L3 ROOT DETECTED -> finish
+11-26 15:31:34.324  8390  8390 D FRIDA CHECK: FRIDA Server DETECTED

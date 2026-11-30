@@ -1,0 +1,11 @@
+## test dirs
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/androidTest
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/diva-android/app/src/test
+## test files count
+       2
+## linter config
+## gradle deps
+apply plugin: 'com.android.application'
+## source file counts
+kt=       0 java=      21
+## module/arch dirs

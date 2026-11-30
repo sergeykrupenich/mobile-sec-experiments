@@ -1,0 +1,3 @@
+11-26 15:31:44.837   529   639 W RuleEvaluation: Integrity rule files are not available.
+11-26 15:31:44.839   529   597 I PackageManager: Integrity check passed for file:///data/app/vmdl832732337.tmp
+11-26 15:31:48.886  8596  8596 D FRIDA CHECK: FRIDA Server NOT RUNNING

@@ -1,0 +1,9 @@
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsActivity.kt:26:            startActivity(Intent(this, InputValidationsWebViewURLActivity::class.java))
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/XSSActivity.kt:6:import android.webkit.WebView
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/XSSActivity.kt:14:        val webView = findViewById<WebView>(R.id.webview)
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsWebViewURLActivity.kt:5:import android.webkit.WebView
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsWebViewURLActivity.kt:9:class InputValidationsWebViewURLActivity : AppCompatActivity() {
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsWebViewURLActivity.kt:15:        val webView = findViewById<WebView>(R.id.webview1)
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/InputValidationsWebViewURLActivity.kt:26:            webView.loadUrl(url)
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/QRCodeXSSActivity.kt:7:import android.webkit.WebView
+/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/AndroGoat/app/src/main/java/owasp/sat/agoat/QRCodeXSSActivity.kt:31:        val webView = findViewById<WebView>(R.id.webviewxss)

@@ -1,0 +1,9 @@
+Real DamnVulnerableBank APK (baseline flavor) on rooted emulator, traffic intercepted by mitmproxy
+Request:  GET http://127.0.0.1:3000/api/health/check  (UA Dalvik/Android 11; host 10.0.2.2 rewritten to 127.0.0.1)
+Response: 200 OK, body {"enc_data": "Gk8SDggaEhJPWwFLDQgFCENAW15XTU8MHxodBgYIQ0BLPRICDgQJGkwaTU8FGx0PRVsWQxcMHRQACgRYU0w0FA4ECRpMGhw="}
+
+Decrypted response (XOR key 'amazing' + base64):
+{"status":{"code":200,"message":"Success"},"data":{"message":"Sucess"}}
+
+=> The app speaks plain HTTP; the 'encryption' is reversible, so a network attacker
+   reads (and can modify) every request/response. End-to-end confirmation of Exp 2 T1+T2.

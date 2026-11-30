@@ -1,0 +1,33 @@
+static-scan run start: 2026-11-26T09:06:29Z
+semgrep 1.172.0 ; mobsfscan v1.2.0
+=== DamnVulnerableBank  (src=apps/Damn-Vulnerable-Bank/DamnVulnerableBank) ===
+  run 1: mobsfscan_rules_hit=14 semgrep_findings=0 (mobsfscan_s=5.75 semgrep_s=3.45)
+  run 2: mobsfscan_rules_hit=14 semgrep_findings=0 (mobsfscan_s=5.66 semgrep_s=2.98)
+  run 3: mobsfscan_rules_hit=14 semgrep_findings=0 (mobsfscan_s=6.12 semgrep_s=3.32)
+  run 4: mobsfscan_rules_hit=14 semgrep_findings=0 (mobsfscan_s=5.65 semgrep_s=2.93)
+  run 5: mobsfscan_rules_hit=14 semgrep_findings=0 (mobsfscan_s=5.85 semgrep_s=3.54)
+=== InsecureBankv2  (src=apps/Android-InsecureBankv2/InsecureBankv2) ===
+  run 1: mobsfscan_rules_hit=15 semgrep_findings=0 (mobsfscan_s=6.34 semgrep_s=4.85)
+  run 2: mobsfscan_rules_hit=15 semgrep_findings=0 (mobsfscan_s=7.28 semgrep_s=3.52)
+  run 3: mobsfscan_rules_hit=15 semgrep_findings=0 (mobsfscan_s=7.72 semgrep_s=3.67)
+  run 4: mobsfscan_rules_hit=15 semgrep_findings=0 (mobsfscan_s=5.93 semgrep_s=3.74)
+  run 5: mobsfscan_rules_hit=15 semgrep_findings=0 (mobsfscan_s=5.76 semgrep_s=3.00)
+=== AndroGoat  (src=apps/AndroGoat/app) ===
+  run 1: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=5.57 semgrep_s=3.05)
+  run 2: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=6.11 semgrep_s=3.06)
+  run 3: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=5.63 semgrep_s=3.73)
+  run 4: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=5.68 semgrep_s=2.98)
+  run 5: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=5.53 semgrep_s=3.16)
+=== DIVA  (src=apps/diva-android/app) ===
+  run 1: mobsfscan_rules_hit=11 semgrep_findings=0 (mobsfscan_s=5.52 semgrep_s=2.86)
+  run 2: mobsfscan_rules_hit=11 semgrep_findings=0 (mobsfscan_s=5.08 semgrep_s=3.31)
+  run 3: mobsfscan_rules_hit=11 semgrep_findings=0 (mobsfscan_s=5.53 semgrep_s=2.80)
+  run 4: mobsfscan_rules_hit=11 semgrep_findings=0 (mobsfscan_s=5.61 semgrep_s=3.25)
+  run 5: mobsfscan_rules_hit=11 semgrep_findings=0 (mobsfscan_s=5.37 semgrep_s=2.72)
+=== OVAA  (src=apps/ovaa/app) ===
+  run 1: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=5.10 semgrep_s=3.01)
+  run 2: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=4.86 semgrep_s=2.80)
+  run 3: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=4.95 semgrep_s=3.36)
+  run 4: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=5.39 semgrep_s=2.93)
+  run 5: mobsfscan_rules_hit=16 semgrep_findings=0 (mobsfscan_s=5.79 semgrep_s=3.55)
+static-scan run end: 2026-11-26T09:10:22Z

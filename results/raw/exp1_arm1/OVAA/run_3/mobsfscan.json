@@ -1,0 +1,378 @@
+{
+  "errors": [],
+  "mobsfscan_version": "1.2.0",
+  "results": {
+    "aes_ecb_mode_default": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/WeakCrypto.java",
+          "match_lines": [
+            17,
+            17
+          ],
+          "match_position": [
+            31,
+            56
+          ],
+          "match_string": "            Cipher instance = Cipher.getInstance(\"AES\");"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+        "description": "Calling Cipher.getInstance(\"AES\") will return AES ECB mode by default. ECB mode is known to be weak as it results in the same ciphertext for identical blocks of plaintext.",
+        "masvs": "MSTG-CRYPTO-2",
+        "owasp-mobile": "M5: Insufficient Cryptography",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x04g-Testing-Cryptography.md#weak-block-cipher-mode",
+        "severity": "ERROR"
+      }
+    },
+    "aes_hardcoded_key": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/WeakCrypto.java",
+          "match_lines": [
+            9,
+            23
+          ],
+          "match_position": [
+            5,
+            6
+          ],
+          "match_string": "    private static final String KEY = \"49u5gh249gh24985ghf429gh4ch8f23f\";\n\n    private WeakCrypto() {\n    }\n\n    public static String encrypt(String data) {\n        try {\n            SecretKeySpec secretKeySpec = new SecretKeySpec(KEY.getBytes(), \"AES\");\n            Cipher instance = Cipher.getInstance(\"AES\");\n            instance.init(Cipher.ENCRYPT_MODE, secretKeySpec);\n            return Base64.encodeToString(instance.doFinal(data.getBytes()), 0);\n        } catch (Exception e) {\n            return \"\";\n        }\n    }"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/WeakCrypto.java",
+          "match_lines": [
+            16,
+            18
+          ],
+          "match_position": [
+            13,
+            63
+          ],
+          "match_string": "            SecretKeySpec secretKeySpec = new SecretKeySpec(KEY.getBytes(), \"AES\");\n            Cipher instance = Cipher.getInstance(\"AES\");\n            instance.init(Cipher.ENCRYPT_MODE, secretKeySpec);"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-321: Use of Hard-coded Cryptographic Key",
+        "description": "Hardcoded encryption key makes AES symmetric encryption useless. An attacker can easily reverse engineer the application and recover the keys.",
+        "masvs": "MSTG-CRYPTO-1",
+        "owasp-mobile": "M5: Insufficient Cryptography",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x04g-Testing-Cryptography.md#common-configuration-issues-mstg-crypto-1-mstg-crypto-2-and-mstg-crypto-3",
+        "severity": "ERROR"
+      }
+    },
+    "android_certificate_pinning": {
+      "metadata": {
+        "cwe": "CWE-295: Improper Certificate Validation",
+        "description": "This app does not use a TLS/SSL certificate or public key pinning in code to detect or prevent MITM attacks in secure communication channel. Please verify if pinning is enabled in `network_security_config.xml`.",
+        "masvs": "MSTG-NETWORK-4",
+        "owasp-mobile": "M3: Insecure Communication",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05g-Testing-Network-Communication.md#testing-custom-certificate-stores-and-certificate-pinning-mstg-network-4",
+        "severity": "INFO"
+      }
+    },
+    "android_certificate_transparency": {
+      "metadata": {
+        "cwe": "CWE-295: Improper Certificate Validation",
+        "description": "This app does not enforce TLS Certificate Transparency that helps to detect SSL certificates that have been mistakenly issued by a certificate authority or maliciously acquired from an otherwise unimpeachable certificate authority.",
+        "masvs": "MSTG-NETWORK-4",
+        "owasp-mobile": "M3: Insecure Communication",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05g-Testing-Network-Communication.md#testing-custom-certificate-stores-and-certificate-pinning-mstg-network-4",
+        "severity": "INFO"
+      }
+    },
+    "android_detect_tapjacking": {
+      "metadata": {
+        "cwe": "CWE-200: Information Exposure",
+        "description": "This app does not have capabilities to prevent tapjacking attacks. An attacker can hijack the user's taps and tricks him into performing some critical operations that he did not intend to.",
+        "masvs": "MSTG-PLATFORM-9",
+        "owasp-mobile": "M1: Improper Platform Usage",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#testing-for-overlay-attacks-mstg-platform-9",
+        "severity": "INFO"
+      }
+    },
+    "android_intent_redirection": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/LoginActivity.java",
+          "match_lines": [
+            79,
+            79
+          ],
+          "match_position": [
+            23,
+            112
+          ],
+          "match_string": "        startActivity(Objects.requireNonNullElseGet(redirectIntent, () -> new Intent(this, MainActivity.class)));"
+        }
+      ],
+      "metadata": {
+        "cwe": "cwe-926",
+        "description": "An Intent received via getParcelableExtra or Intent.parseUri is re-dispatched. If the component is exported, a malicious app can supply an embedded Intent and escalate privileges (intent redirection).",
+        "masvs": "MSTG-PLATFORM-4",
+        "owasp-mobile": "M1: Improper Platform Usage",
+        "reference": "https://mas.owasp.org/MASTG/Android/0x05h-Testing-Platform-Interaction/",
+        "severity": "ERROR"
+      }
+    },
+    "android_logging": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/LoginActivity.java",
+          "match_lines": [
+            59,
+            60
+          ],
+          "match_position": [
+            9,
+            50
+          ],
+          "match_string": "        LoginData loginData = new LoginData(email, password);\n        Log.d(\"ovaa\", \"Processing \" + loginData);"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/LoginActivity.java",
+          "match_lines": [
+            60,
+            60
+          ],
+          "match_position": [
+            9,
+            50
+          ],
+          "match_string": "        Log.d(\"ovaa\", \"Processing \" + loginData);"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+        "description": "The App logs information. Please ensure that sensitive information is never logged.",
+        "masvs": "MSTG-STORAGE-3",
+        "owasp-mobile": "M1: Improper Platform Usage",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#logs",
+        "severity": "INFO"
+      }
+    },
+    "android_manifest_allow_backup": {
+      "files": [
+        {
+          "file_path": "apps/ovaa/app/src/main/AndroidManifest.xml",
+          "match_lines": [
+            1,
+            1
+          ],
+          "match_position": [
+            1,
+            1
+          ],
+          "match_string": "android:allowBackup=true"
+        }
+      ],
+      "metadata": {
+        "cwe": "cwe-921",
+        "description": "This flag allows anyone to backup your application data via adb. It allows users who have enabled USB debugging to copy application data off of the device.",
+        "masvs": "storage-8",
+        "owasp-mobile": "m1",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#static-analysis-7",
+        "severity": "WARNING"
+      }
+    },
+    "android_prevent_screenshot": {
+      "metadata": {
+        "cwe": "CWE-200: Information Exposure",
+        "description": "This app does not have capabilities to prevent against Screenshots from Recent Task History/ Now On Tap etc.",
+        "masvs": "MSTG-STORAGE-9",
+        "owasp-mobile": "M2: Insecure Data Storage",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#finding-sensitive-information-in-auto-generated-screenshots-mstg-storage-9",
+        "severity": "INFO"
+      }
+    },
+    "android_provider_path_traversal": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/providers/TheftOverwriteProvider.java",
+          "match_lines": [
+            48,
+            48
+          ],
+          "match_position": [
+            14,
+            98
+          ],
+          "match_string": "        File file = new File(Environment.getExternalStorageDirectory(), uri.getLastPathSegment());"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+        "description": "ContentProvider openFile() or openAssetFile() builds a filesystem path from the URI without checking that file's canonical path. If the provider is exported, any app can traverse outside the intended directory using ../ segments.",
+        "masvs": "MSTG-PLATFORM-4",
+        "owasp-mobile": "M1: Improper Platform Usage",
+        "reference": "https://mas.owasp.org/MASTG/tests/android/MASVS-PLATFORM/MASTG-TEST-0022/",
+        "severity": "ERROR"
+      }
+    },
+    "android_root_detection": {
+      "metadata": {
+        "cwe": "CWE-919: Weaknesses in Mobile Applications",
+        "description": "This app does not have root detection capabilities. Running a sensitive application on a rooted device questions the device integrity and affects users data.",
+        "masvs": "MSTG-RESILIENCE-1",
+        "owasp-mobile": "M8: Code Tampering",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05j-Testing-Resiliency-Against-Reverse-Engineering.md#testing-root-detection-mstg-resilience-1",
+        "severity": "INFO"
+      }
+    },
+    "android_safetynet_api": {
+      "metadata": {
+        "cwe": "CWE-353: Missing Support for Integrity Check",
+        "description": "This app does not uses SafetyNet Attestation API that provides cryptographically-signed attestation, assessing the device's integrity. This check helps to ensure that the servers are interacting with the genuine app running on a genuine Android device. ",
+        "masvs": "MSTG-RESILIENCE-1",
+        "owasp-mobile": "M8: Code Tampering",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05j-Testing-Resiliency-Against-Reverse-Engineering.md#testing-root-detection-mstg-resilience-1",
+        "severity": "INFO"
+      }
+    },
+    "android_task_hijacking2": {
+      "files": [
+        {
+          "file_path": "apps/ovaa/app/src/main/AndroidManifest.xml",
+          "match_lines": [
+            1,
+            1
+          ],
+          "match_position": [
+            1,
+            1
+          ],
+          "match_string": "Activity exported, targetSdk<29 and launchMode != singleInstance or taskAffinity is not empty"
+        }
+      ],
+      "metadata": {
+        "cwe": "cwe-1021",
+        "description": "Activity is found to be vulnerable to StrandHogg 2.0 task hijacking vulnerability. When vulnerable, it is possible for other applications to place a malicious activity on top of the activity stack of the vulnerable application. This makes the application an easy target for phishing attacks. The vulnerability can be remediated by setting the launch mode attribute to \"singleInstance\" and by setting an empty taskAffinity (taskAffinity=\"\"). You can also update the target SDK version (26) of the app to 29 or higher to fix this issue at platform level.",
+        "masvs": "platform-1",
+        "owasp-mobile": "m1",
+        "reference": "https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05a-Platform-Overview.md",
+        "severity": "ERROR"
+      }
+    },
+    "hardcoded_api_key": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/LoginActivity.java",
+          "match_lines": [
+            27,
+            27
+          ],
+          "match_position": [
+            5,
+            71
+          ],
+          "match_string": "    public static final String INTENT_REDIRECT_KEY = \"redirect_intent\";"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java",
+          "match_lines": [
+            11,
+            11
+          ],
+          "match_position": [
+            5,
+            52
+          ],
+          "match_string": "    private static final String EMAIL_KEY = \"email\";"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java",
+          "match_lines": [
+            12,
+            12
+          ],
+          "match_position": [
+            5,
+            58
+          ],
+          "match_string": "    private static final String PASSWORD_KEY = \"password\";"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java",
+          "match_lines": [
+            13,
+            13
+          ],
+          "match_position": [
+            5,
+            60
+          ],
+          "match_string": "    private static final String LOGIN_URL_KEY = \"login_url\";"
+        },
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/WeakCrypto.java",
+          "match_lines": [
+            9,
+            9
+          ],
+          "match_position": [
+            5,
+            73
+          ],
+          "match_string": "    private static final String KEY = \"49u5gh249gh24985ghf429gh4ch8f23f\";"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-798: Use of Hard-coded Credentials",
+        "description": "A hardcoded Key is identified.",
+        "masvs": "MSTG-STORAGE-14",
+        "owasp-mobile": "M9: Reverse Engineering",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#storing-a-key---example",
+        "severity": "WARNING"
+      }
+    },
+    "hardcoded_password": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/utils/LoginUtils.java",
+          "match_lines": [
+            12,
+            12
+          ],
+          "match_position": [
+            5,
+            58
+          ],
+          "match_string": "    private static final String PASSWORD_KEY = \"password\";"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-798: Use of Hard-coded Credentials",
+        "description": "A hardcoded password in plain text is identified.",
+        "masvs": "MSTG-STORAGE-14",
+        "owasp-mobile": "M9: Reverse Engineering",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05d-Testing-Data-Storage.md#storing-a-key---example",
+        "severity": "WARNING"
+      }
+    },
+    "webview_allow_file_from_url": {
+      "files": [
+        {
+          "file_path": "/Users/sergeykrupenich/Documents/mobile-sec-experiments/apps/ovaa/app/src/main/java/oversecured/ovaa/activities/WebViewActivity.java",
+          "match_lines": [
+            27,
+            27
+          ],
+          "match_position": [
+            9,
+            67
+          ],
+          "match_string": "        webView.getSettings().setAllowFileAccessFromFileURLs(true);"
+        }
+      ],
+      "metadata": {
+        "cwe": "CWE-200: Information Exposure",
+        "description": "Ensure that user controlled URLs never reaches the Webview. Enabling file access from URLs in WebView can leak sensitive information from the file system.",
+        "masvs": "MSTG-PLATFORM-7",
+        "owasp-mobile": "M1: Improper Platform Usage",
+        "reference": "https://github.com/MobSF/owasp-mstg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#static-analysis-6",
+        "severity": "WARNING"
+      }
+    }
+  }
+}

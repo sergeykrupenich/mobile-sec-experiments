@@ -1,0 +1,7 @@
+11-26 15:32:06.481   529   639 W RuleEvaluation: Integrity rule files are not available.
+11-26 15:32:06.482   529   597 I PackageManager: Integrity check passed for file:///data/app/vmdl369407557.tmp
+11-26 15:32:10.383  8918  8918 D FRIDA CHECK: FRIDA Server NOT RUNNING
+11-26 15:32:10.392  8918  8918 D RASP    : L4 integrity sig=01fa44a94bdcef9606304a8482ca362e9283e3df6d7014fc7a3acc09977e3098 expected=01fa44a94bdcef9606304a8482ca362e9283e3df6d7014fc7a3acc09977e3098 ok=true
+11-26 15:32:10.393  8918  8918 D RASP    : L4 enabled_accessibility_services=null
+11-26 15:32:10.393  8918  8918 D RASP    : L4 OK (integrity + accessibility clean)
+11-26 15:32:10.393  8918  8918 D RASP_L5 : L5 monitor initialised

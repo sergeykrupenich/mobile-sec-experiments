@@ -1,0 +1,6 @@
+Damn-Vulnerable-Bank  https://github.com/rewanthtammana/Damn-Vulnerable-Bank  5136c3484c704dc74e8837e324ac24b1452a1e31
+Android-InsecureBankv2  https://github.com/dineshshetty/Android-InsecureBankv2  3c8cc3a3ce45ed56d0f58f236b541b41f992e51f
+AndroGoat  https://github.com/satishpatnayak/AndroGoat  77996f239587a8ed2691629777374b5f4a364589
+diva-android  https://github.com/payatu/diva-android  2bb63b531ba66c22563ac0911973389e2a0cb723
+ovaa  https://github.com/oversecured/ovaa  e5d5a8baef62117d93b1314c1f6b30aefd38bd68
+owasp-mastg  https://github.com/OWASP/owasp-mastg  c80a12abf2ece138fbd906e90c325ccca2754a4f
