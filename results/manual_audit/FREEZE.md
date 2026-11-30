@@ -32,6 +32,36 @@ re-verified against the source before the freeze.
 4. Only AFTER step 3: create `results/manual_audit/<app>_groundtruth.csv` from each app's
    documented vulnerability list, then run the scoring script. Record that second commit here.
 
+## Arm-3 verification results (author blind pass)
+
+Author: S. Krupenich. Blind — no ground-truth list, walkthrough, or spoiler was opened
+before this freeze.
+
+| App | Rows | confirmed | rejected | added |
+| --- | --- | --- | --- | --- |
+| DamnVulnerableBank | 12 | 11 | 1 | 0 |
+| InsecureBankv2 | 18 | 16 | 2 | 0 |
+| OVAA | 16 | 16 | 0 | 0 |
+| DIVA | 17 | 17 | 0 | 0 |
+| AndroGoat | 26 | 26 | 0 | 0 |
+| **Total** | **89** | **86** | **3** | **0** |
+
+Rejected findings (author reasoning recorded verbatim in each CSV `note`):
+- **DVB-11** — API base URL stored in SharedPreferences: bad practice, not a threat (the
+  base URL is public/known; the real question is how data is transferred).
+- **IB2-16** — malformed namespaced permission tags: declaring permissions is not itself a
+  vulnerability.
+- **IB2-17** — hardcoded *test* credentials: acceptable in source provided they are not
+  real/production secrets.
+
+No rows were added — the blind pass surfaced no agent misses (all 5 apps, 0 `added`).
+
+**Review time.** `minutes_spent` is the author's approximate **per-row** time, reported as
+per-app ranges and recorded at range midpoint: DamnVulnerableBank & InsecureBankv2 non-exception
+rows = 12.5; OVAA = 7.5; DIVA & AndroGoat = 6.5. The three exception rows carry the author's
+specific times (DVB-11 = 5; IB2-16 = 7.5; IB2-17 = 7.5; AG-23 = 10). These are author-reported
+estimates, not stopwatch measurements.
+
 ## Arm-3 freeze commit
 
-(to be filled after the author completes verification)
+(recorded in the bookkeeping commit immediately following the freeze)
