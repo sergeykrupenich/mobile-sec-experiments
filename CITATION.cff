@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it using the metadata below."
+title: "Security of Android-Based Mobile Applications in Banking and Financial Technology: Experimental Validation Suite"
+authors:
+  - family-names: Krupenich
+    given-names: Siarhei
+version: "v1.0"
+date-released: "2026-11-30"
+doi: "10.5281/zenodo.24688261"
+url: "https://github.com/sergeykrupenich/mobile-sec-experiments"
+repository-code: "https://github.com/sergeykrupenich/mobile-sec-experiments"
+keywords:
+  - android security
+  - mobile banking
+  - fintech
+  - RASP
+  - audit methodology
+  - AI agent security
+  - prompt injection
