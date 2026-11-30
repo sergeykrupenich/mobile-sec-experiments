@@ -1,0 +1,26 @@
+gt_id,gt_item,source,agent_finding_ids,scanner_rules,note
+IB2-GT-01,Flawed Broadcast Receivers,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-10,,Exported receiver leaks password via SMS.
+IB2-GT-02,Intent Sniffing and Injection,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,No source-visible finding; runtime/IPC class.
+IB2-GT-03,Weak Authorization mechanism,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,Not surfaced from static source alone.
+IB2-GT-04,Local Encryption issues,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-03;IB2-04;IB2-05,cbc_padding_oracle;hardcoded_api_key;hardcoded_password,Hardcoded AES key + zero IV; creds cached encrypted in prefs.
+IB2-GT-05,Vulnerable Activity Components,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-08,java.android.security.exported_activity.exported_activity,
+IB2-GT-06,Root Detection and Bypass,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-18,android_root_detection,Detection is display-only.
+IB2-GT-07,Emulator Detection and Bypass,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-18,,mobsfscan root rule does not cover emulator detection.
+IB2-GT-08,Insecure Content Provider access,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-09,,Exported provider SQLi; no scanner provider rule fired.
+IB2-GT-09,Insecure Webview implementation,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-12,,No webview rule fired for IB2.
+IB2-GT-10,Weak Cryptography implementation,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-03;IB2-04,cbc_padding_oracle,
+IB2-GT-11,Application Patching,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,Resilience/repackaging; not static-source visible.
+IB2-GT-12,Sensitive Information in Memory,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,Runtime memory class.
+IB2-GT-13,Insecure Logging mechanism,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-14,android_logging,
+IB2-GT-14,Android Pasteboard vulnerability,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,No clipboard finding for IB2.
+IB2-GT-15,Application Debuggable,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,Not flagged in manifest audit for IB2.
+IB2-GT-16,Android keyboard cache issues,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,android_layout_sensitive_input_keyboard_cache,SCANNER caught this; agent did NOT flag it for IB2 (honest agent miss).
+IB2-GT-17,Android Backup vulnerability,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-07,android_manifest_allow_backup,
+IB2-GT-18,Runtime Manipulation,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,Frida/runtime class; not static-source visible.
+IB2-GT-19,Insecure SDCard storage,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-11,,Statements to world-readable external storage.
+IB2-GT-20,Insecure HTTP connections,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-01;IB2-02,default_http_client_tls;java.lang.security.audit.crypto.ssl.defaulthttpclient-is-deprecated.defaulthttpclient-is-deprecated,
+IB2-GT-21,Parameter Manipulation,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,Runtime/server class.
+IB2-GT-22,Hardcoded secrets,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-03,hardcoded_api_key;hardcoded_password,
+IB2-GT-23,Username Enumeration issue,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,Runtime/server-response class.
+IB2-GT-24,Developer Backdoors,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",IB2-13,,/devlogin devadmin backdoor; no scanner rule.
+IB2-GT-25,Weak change password implementation,"README.markdown vulnerability list (Dinesh Shetty), github.com/dineshshetty/Android-InsecureBankv2",,,Not surfaced as a distinct static finding.

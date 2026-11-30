@@ -1,0 +1,19 @@
+gt_id,gt_item,source,agent_finding_ids,scanner_rules,note
+OVAA-GT-01,login_url override via deeplink (credential leak),"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-02,,
+OVAA-GT-02,Arbitrary content-provider access via grantUriPermissions deeplink,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-11,,
+OVAA-GT-03,Vulnerable host validation in webview deeplink,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-12,webview_allow_file_from_url,
+OVAA-GT-04,Arbitrary URL / file theft via setAllowFileAccessFromFileURLs WebView,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-12,webview_allow_file_from_url,
+OVAA-GT-05,Access to arbitrary activities via redirect_intent (LoginActivity),"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-13,android_intent_redirection,
+OVAA-GT-06,File theft in MainActivity via ACTION_PICK interception,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",,,Runtime IPC interception; not surfaced statically.
+OVAA-GT-07,Insecure broadcast of credentials,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-10,,
+OVAA-GT-08,Insecure activity launch carrying encrypted token (WEBVIEW action),"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-16,java.android.security.exported_activity.exported_activity,
+OVAA-GT-09,Arbitrary file deletion via DeleteFilesSerializable deserialization,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",,,Deserialization gadget; not surfaced statically.
+OVAA-GT-10,Memory corruption via MemoryCorruptionParcelable,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",,,Native/runtime memory class.
+OVAA-GT-11,Memory corruption via MemoryCorruptionSerializable,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",,,Native/runtime memory class.
+OVAA-GT-12,Arbitrary file r/w via TheftOverwriteProvider path traversal,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-08,android_provider_path_traversal,
+OVAA-GT-13,Credential leak to app logs (InsecureLoggerService / LoginActivity),"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-07;OVAA-09,android_logging,
+OVAA-GT-14,Hardcoded AES key in WeakCrypto,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-03,aes_hardcoded_key;aes_ecb_mode_default,
+OVAA-GT-15,Arbitrary code execution from third-party apps (OversecuredApplication),"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-14,,
+OVAA-GT-16,Over-wide file-sharing fileprovider (root path),"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-08,android_provider_path_traversal,Same provider exposure.
+OVAA-GT-17,Hardcoded dev-endpoint credentials in strings.xml (test_url),"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-04,hardcoded_password;hardcoded_api_key,
+OVAA-GT-18,Arbitrary code execution via DEX in world-readable dir,"README.md 'List of vulnerabilities' items 1-18 (Oversecured), github.com/oversecured/ovaa",OVAA-14,,Dynamic code loading from external storage.

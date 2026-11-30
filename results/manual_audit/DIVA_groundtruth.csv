@@ -1,0 +1,14 @@
+gt_id,gt_item,source,agent_finding_ids,scanner_rules,note
+DIVA-GT-01,Insecure Logging,"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-13,android_logging,
+DIVA-GT-02,Hardcoding Issues - Part 1 (Java),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-01,,No hardcoded-secret rule fired for DIVA.
+DIVA-GT-03,Insecure Data Storage - Part 1 (shared prefs),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-04,,
+DIVA-GT-04,Insecure Data Storage - Part 2 (SQLite),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-05,,
+DIVA-GT-05,Insecure Data Storage - Part 3 (temp file),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-06,,
+DIVA-GT-06,Insecure Data Storage - Part 4 (external storage),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-07,,
+DIVA-GT-07,Input Validation - Part 1 (SQL injection),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-08,sqlite_injection,
+DIVA-GT-08,Input Validation - Part 2 (WebView),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-11,,No webview rule fired for DIVA.
+DIVA-GT-09,Access Control - Part 1 (exported notes provider),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-09,,
+DIVA-GT-10,Access Control - Part 2 (implicitly exported activities),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-10,java.android.security.exported_activity.exported_activity,
+DIVA-GT-11,Access Control - Part 3 (UI-only PIN gate),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-16,,
+DIVA-GT-12,Hardcoding Issues - Part 2 (native lib),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-02,,Hardcoded key in JNI; no scanner rule.
+DIVA-GT-13,Input Validation - Part 3 (native buffer overflow),"README.md 'Current Challenges' 1-13 (Payatu diva-android), github.com/payatu/diva-android",DIVA-12,c.lang.security.insecure-use-string-copy-fn.insecure-use-string-copy-fn,

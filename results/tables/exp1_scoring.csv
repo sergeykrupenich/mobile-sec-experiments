@@ -1,0 +1,7 @@
+app,confirmed,rejected,agent_precision_pct,gt_total,agent_covered,agent_recall_pct,scanner_covered,scanner_recall_pct,agent_f1_pct,expert_minutes,scanner_seconds,n_beyond_documented,beyond_ids
+DamnVulnerableBank,11,1,91.7,9,9,100.0,7,77.8,95.7,142.5,10.92,4,DVB-01;DVB-02;DVB-05;DVB-06
+InsecureBankv2,16,2,88.9,25,14,56.0,9,36.0,68.7,215.0,10.63,2,IB2-06;IB2-15
+OVAA,16,0,100.0,18,14,77.8,9,50.0,87.5,120.0,10.36,4,OVAA-01;OVAA-05;OVAA-06;OVAA-15
+DIVA,17,0,100.0,13,13,100.0,4,30.8,100.0,110.5,11.22,4,DIVA-03;DIVA-14;DIVA-15;DIVA-17
+AndroGoat,26,0,100.0,33,29,87.9,13,39.4,93.6,172.5,10.83,3,AG-18;AG-23;AG-25
+OVERALL,86,3,96.6,98,79,80.6,42,42.9,87.9,760.5,53.96,17,

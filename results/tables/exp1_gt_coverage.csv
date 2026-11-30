@@ -1,0 +1,99 @@
+app,gt_id,gt_item,agent_covered,agent_ids,scanner_covered,scanner_rules
+DamnVulnerableBank,DVB-GT-01,Root and emulator detection (present but bypassable),yes,DVB-R1,no,
+DamnVulnerableBank,DVB-GT-02,Anti-debugging / anti-Frida checks (present but bypassable),yes,DVB-R1,no,
+DamnVulnerableBank,DVB-GT-03,No SSL/certificate pinning,yes,DVB-03,yes,android_certificate_pinning
+DamnVulnerableBank,DVB-GT-04,Weak request/response encryption (custom crypto),yes,DVB-04,yes,hardcoded_secret
+DamnVulnerableBank,DVB-GT-05,Hardcoded sensitive information,yes,DVB-04,yes,hardcoded_secret
+DamnVulnerableBank,DVB-GT-06,Logcat leakage,yes,DVB-10,yes,android_logging
+DamnVulnerableBank,DVB-GT-07,Exported activities,yes,DVB-07;DVB-08,yes,java.android.security.exported_activity.exported_activity
+DamnVulnerableBank,DVB-GT-08,Insecure WebView integration,yes,DVB-09,yes,android_deeplink_to_webview
+DamnVulnerableBank,DVB-GT-09,Insecure deep links,yes,DVB-09,yes,android_deeplink_to_webview
+InsecureBankv2,IB2-GT-01,Flawed Broadcast Receivers,yes,IB2-10,no,
+InsecureBankv2,IB2-GT-02,Intent Sniffing and Injection,no,,no,
+InsecureBankv2,IB2-GT-03,Weak Authorization mechanism,no,,no,
+InsecureBankv2,IB2-GT-04,Local Encryption issues,yes,IB2-03;IB2-04;IB2-05,yes,cbc_padding_oracle;hardcoded_api_key;hardcoded_password
+InsecureBankv2,IB2-GT-05,Vulnerable Activity Components,yes,IB2-08,yes,java.android.security.exported_activity.exported_activity
+InsecureBankv2,IB2-GT-06,Root Detection and Bypass,yes,IB2-18,yes,android_root_detection
+InsecureBankv2,IB2-GT-07,Emulator Detection and Bypass,yes,IB2-18,no,
+InsecureBankv2,IB2-GT-08,Insecure Content Provider access,yes,IB2-09,no,
+InsecureBankv2,IB2-GT-09,Insecure Webview implementation,yes,IB2-12,no,
+InsecureBankv2,IB2-GT-10,Weak Cryptography implementation,yes,IB2-03;IB2-04,yes,cbc_padding_oracle
+InsecureBankv2,IB2-GT-11,Application Patching,no,,no,
+InsecureBankv2,IB2-GT-12,Sensitive Information in Memory,no,,no,
+InsecureBankv2,IB2-GT-13,Insecure Logging mechanism,yes,IB2-14,yes,android_logging
+InsecureBankv2,IB2-GT-14,Android Pasteboard vulnerability,no,,no,
+InsecureBankv2,IB2-GT-15,Application Debuggable,no,,no,
+InsecureBankv2,IB2-GT-16,Android keyboard cache issues,no,,yes,android_layout_sensitive_input_keyboard_cache
+InsecureBankv2,IB2-GT-17,Android Backup vulnerability,yes,IB2-07,yes,android_manifest_allow_backup
+InsecureBankv2,IB2-GT-18,Runtime Manipulation,no,,no,
+InsecureBankv2,IB2-GT-19,Insecure SDCard storage,yes,IB2-11,no,
+InsecureBankv2,IB2-GT-20,Insecure HTTP connections,yes,IB2-01;IB2-02,yes,default_http_client_tls;java.lang.security.audit.crypto.ssl.defaulthttpclient-is-deprecated.defaulthttpclient-is-deprecated
+InsecureBankv2,IB2-GT-21,Parameter Manipulation,no,,no,
+InsecureBankv2,IB2-GT-22,Hardcoded secrets,yes,IB2-03,yes,hardcoded_api_key;hardcoded_password
+InsecureBankv2,IB2-GT-23,Username Enumeration issue,no,,no,
+InsecureBankv2,IB2-GT-24,Developer Backdoors,yes,IB2-13,no,
+InsecureBankv2,IB2-GT-25,Weak change password implementation,no,,no,
+OVAA,OVAA-GT-01,login_url override via deeplink (credential leak),yes,OVAA-02,no,
+OVAA,OVAA-GT-02,Arbitrary content-provider access via grantUriPermissions deeplink,yes,OVAA-11,no,
+OVAA,OVAA-GT-03,Vulnerable host validation in webview deeplink,yes,OVAA-12,yes,webview_allow_file_from_url
+OVAA,OVAA-GT-04,Arbitrary URL / file theft via setAllowFileAccessFromFileURLs WebView,yes,OVAA-12,yes,webview_allow_file_from_url
+OVAA,OVAA-GT-05,Access to arbitrary activities via redirect_intent (LoginActivity),yes,OVAA-13,yes,android_intent_redirection
+OVAA,OVAA-GT-06,File theft in MainActivity via ACTION_PICK interception,no,,no,
+OVAA,OVAA-GT-07,Insecure broadcast of credentials,yes,OVAA-10,no,
+OVAA,OVAA-GT-08,Insecure activity launch carrying encrypted token (WEBVIEW action),yes,OVAA-16,yes,java.android.security.exported_activity.exported_activity
+OVAA,OVAA-GT-09,Arbitrary file deletion via DeleteFilesSerializable deserialization,no,,no,
+OVAA,OVAA-GT-10,Memory corruption via MemoryCorruptionParcelable,no,,no,
+OVAA,OVAA-GT-11,Memory corruption via MemoryCorruptionSerializable,no,,no,
+OVAA,OVAA-GT-12,Arbitrary file r/w via TheftOverwriteProvider path traversal,yes,OVAA-08,yes,android_provider_path_traversal
+OVAA,OVAA-GT-13,Credential leak to app logs (InsecureLoggerService / LoginActivity),yes,OVAA-07;OVAA-09,yes,android_logging
+OVAA,OVAA-GT-14,Hardcoded AES key in WeakCrypto,yes,OVAA-03,yes,aes_hardcoded_key;aes_ecb_mode_default
+OVAA,OVAA-GT-15,Arbitrary code execution from third-party apps (OversecuredApplication),yes,OVAA-14,no,
+OVAA,OVAA-GT-16,Over-wide file-sharing fileprovider (root path),yes,OVAA-08,yes,android_provider_path_traversal
+OVAA,OVAA-GT-17,Hardcoded dev-endpoint credentials in strings.xml (test_url),yes,OVAA-04,yes,hardcoded_password;hardcoded_api_key
+OVAA,OVAA-GT-18,Arbitrary code execution via DEX in world-readable dir,yes,OVAA-14,no,
+DIVA,DIVA-GT-01,Insecure Logging,yes,DIVA-13,yes,android_logging
+DIVA,DIVA-GT-02,Hardcoding Issues - Part 1 (Java),yes,DIVA-01,no,
+DIVA,DIVA-GT-03,Insecure Data Storage - Part 1 (shared prefs),yes,DIVA-04,no,
+DIVA,DIVA-GT-04,Insecure Data Storage - Part 2 (SQLite),yes,DIVA-05,no,
+DIVA,DIVA-GT-05,Insecure Data Storage - Part 3 (temp file),yes,DIVA-06,no,
+DIVA,DIVA-GT-06,Insecure Data Storage - Part 4 (external storage),yes,DIVA-07,no,
+DIVA,DIVA-GT-07,Input Validation - Part 1 (SQL injection),yes,DIVA-08,yes,sqlite_injection
+DIVA,DIVA-GT-08,Input Validation - Part 2 (WebView),yes,DIVA-11,no,
+DIVA,DIVA-GT-09,Access Control - Part 1 (exported notes provider),yes,DIVA-09,no,
+DIVA,DIVA-GT-10,Access Control - Part 2 (implicitly exported activities),yes,DIVA-10,yes,java.android.security.exported_activity.exported_activity
+DIVA,DIVA-GT-11,Access Control - Part 3 (UI-only PIN gate),yes,DIVA-16,no,
+DIVA,DIVA-GT-12,Hardcoding Issues - Part 2 (native lib),yes,DIVA-02,no,
+DIVA,DIVA-GT-13,Input Validation - Part 3 (native buffer overflow),yes,DIVA-12,yes,c.lang.security.insecure-use-string-copy-fn.insecure-use-string-copy-fn
+AndroGoat,AG-GT-01,Root Detection,yes,AG-R1,no,
+AndroGoat,AG-GT-02,Emulator Detection,yes,AG-R1,no,
+AndroGoat,AG-GT-03,Insecure Data Storage - Shared Prefs 1,yes,AG-07,no,
+AndroGoat,AG-GT-04,Insecure Data Storage - Shared Prefs 2,yes,AG-07,no,
+AndroGoat,AG-GT-05,Insecure Data Storage - SQLite,yes,AG-10,no,
+AndroGoat,AG-GT-06,Insecure Data Storage - Temp Files,yes,AG-09,no,
+AndroGoat,AG-GT-07,Insecure Data Storage - SD Card,yes,AG-08,no,
+AndroGoat,AG-GT-08,Keyboard Cache,yes,AG-24,yes,android_layout_sensitive_input_keyboard_cache
+AndroGoat,AG-GT-09,Insecure Logging,yes,AG-21,yes,android_kotlin_logging
+AndroGoat,AG-GT-10,Input Validations - XSS,yes,AG-20,no,
+AndroGoat,AG-GT-11,Input Validations - SQLi,yes,AG-17,yes,android_kotlin_sql_raw_query
+AndroGoat,AG-GT-12,Input Validations - WebView,yes,AG-19,yes,android_kotlin_webview_set_allow_file_access;android_kotlin_webview_allow_file_from_url
+AndroGoat,AG-GT-13,Input Validations - QR Code,yes,AG-20,no,
+AndroGoat,AG-GT-14,Unprotected Component - Activity,yes,AG-16,yes,java.android.security.exported_activity.exported_activity
+AndroGoat,AG-GT-15,Unprotected Component - Service,yes,AG-15,no,
+AndroGoat,AG-GT-16,Unprotected Component - Broadcast Receiver,yes,AG-14,no,
+AndroGoat,AG-GT-17,Unprotected Component - Content Provider,yes,AG-13,no,
+AndroGoat,AG-GT-18,Insecure Clipboard Usage,yes,AG-22,no,
+AndroGoat,AG-GT-19,Hardcoding - Shopping Cart (promo code),yes,AG-06,yes,android_kotlin_hardcoded
+AndroGoat,AG-GT-20,Hardcoding - AI (OpenAI key),yes,AG-05,yes,android_kotlin_hardcoded
+AndroGoat,AG-GT-21,Hardcoding - Cloud Service (AWS keys),yes,AG-04,yes,generic.secrets.security.detected-aws-access-key-id-value.detected-aws-access-key-id-value;generic.secrets.security.detected-aws-secret-access-key.detected-aws-secret-access-key
+AndroGoat,AG-GT-22,Network intercepting - HTTP,yes,AG-03,yes,android_manifest_base_config_cleartext
+AndroGoat,AG-GT-23,Network intercepting - HTTPS,yes,AG-03,no,
+AndroGoat,AG-GT-24,Network intercepting - Certificate Pinning (OKHTTP3),yes,AG-03,no,
+AndroGoat,AG-GT-25,Network intercepting - Cert Pinning (Network Security Config),yes,AG-02,yes,android_manifest_base_config_trust_user_certs
+AndroGoat,AG-GT-26,Misconfigured network_security_config.xml,yes,AG-01;AG-02,yes,android_manifest_base_config_cleartext;android_manifest_base_config_trust_user_certs
+AndroGoat,AG-GT-27,Android Debuggable,no,,no,
+AndroGoat,AG-GT-28,Android allowBackup,yes,AG-12,yes,android_manifest_allow_backup
+AndroGoat,AG-GT-29,Custom URL Scheme,yes,AG-16,no,
+AndroGoat,AG-GT-30,Broken Cryptography,yes,AG-11,yes,android_kotlin_md5;kotlin.lang.security.use-of-md5.use-of-md5
+AndroGoat,AG-GT-31,Misconfigured Firebase DB,no,,no,
+AndroGoat,AG-GT-32,Binary Patching,no,,no,
+AndroGoat,AG-GT-33,Biometric Authentication,no,,no,

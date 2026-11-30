@@ -1,0 +1,34 @@
+gt_id,gt_item,source,agent_finding_ids,scanner_rules,note
+AG-GT-01,Root Detection,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-R1,,No scanner root rule fired for AndroGoat (Kotlin ruleset).
+AG-GT-02,Emulator Detection,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-R1,,
+AG-GT-03,Insecure Data Storage - Shared Prefs 1,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-07,,
+AG-GT-04,Insecure Data Storage - Shared Prefs 2,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-07,,
+AG-GT-05,Insecure Data Storage - SQLite,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-10,,
+AG-GT-06,Insecure Data Storage - Temp Files,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-09,,
+AG-GT-07,Insecure Data Storage - SD Card,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-08,,
+AG-GT-08,Keyboard Cache,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-24,android_layout_sensitive_input_keyboard_cache,
+AG-GT-09,Insecure Logging,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-21,android_kotlin_logging,
+AG-GT-10,Input Validations - XSS,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-20,,
+AG-GT-11,Input Validations - SQLi,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-17,android_kotlin_sql_raw_query,
+AG-GT-12,Input Validations - WebView,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-19,android_kotlin_webview_set_allow_file_access;android_kotlin_webview_allow_file_from_url,
+AG-GT-13,Input Validations - QR Code,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-20,,QRCode XSS activity.
+AG-GT-14,Unprotected Component - Activity,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-16,java.android.security.exported_activity.exported_activity,
+AG-GT-15,Unprotected Component - Service,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-15,,
+AG-GT-16,Unprotected Component - Broadcast Receiver,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-14,,
+AG-GT-17,Unprotected Component - Content Provider,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-13,,
+AG-GT-18,Insecure Clipboard Usage,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-22,,
+AG-GT-19,Hardcoding - Shopping Cart (promo code),README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-06,android_kotlin_hardcoded,
+AG-GT-20,Hardcoding - AI (OpenAI key),README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-05,android_kotlin_hardcoded,
+AG-GT-21,Hardcoding - Cloud Service (AWS keys),README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-04,generic.secrets.security.detected-aws-access-key-id-value.detected-aws-access-key-id-value;generic.secrets.security.detected-aws-secret-access-key.detected-aws-secret-access-key,
+AG-GT-22,Network intercepting - HTTP,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-03,android_manifest_base_config_cleartext,
+AG-GT-23,Network intercepting - HTTPS,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-03,,Selective-only pinning allows HTTPS MITM in debug.
+AG-GT-24,Network intercepting - Certificate Pinning (OKHTTP3),README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-03,,
+AG-GT-25,Network intercepting - Cert Pinning (Network Security Config),README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-02,android_manifest_base_config_trust_user_certs,
+AG-GT-26,Misconfigured network_security_config.xml,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-01;AG-02,android_manifest_base_config_cleartext;android_manifest_base_config_trust_user_certs,
+AG-GT-27,Android Debuggable,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),,,Not flagged for AndroGoat.
+AG-GT-28,Android allowBackup,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-12,android_manifest_allow_backup,
+AG-GT-29,Custom URL Scheme,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-16,,androgoat:// deeplink bypasses PIN.
+AG-GT-30,Broken Cryptography,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),AG-11,android_kotlin_md5;kotlin.lang.security.use-of-md5.use-of-md5,PIN hashed with MD5.
+AG-GT-31,Misconfigured Firebase DB,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),,,Runtime/remote config; not surfaced statically.
+AG-GT-32,Binary Patching,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),,,Resilience/repackaging class.
+AG-GT-33,Biometric Authentication,README.md 'All Vulnerabilities covered in this app' 1-33 (satishpatnayak/AndroGoat),,,Not surfaced as a distinct static finding.

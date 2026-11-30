@@ -72,3 +72,19 @@ estimates, not stopwatch measurements.
 Next (scoring, done after this freeze): build `results/manual_audit/<app>_groundtruth.csv`
 from each app's documented vulnerability list, then run the scoring script and record that
 commit here.
+
+## Scoring commit (done after arm-3 freeze)
+
+Ground truth built from each app's own documented list (`tools/build_exp1_groundtruth.py`,
+98 items across 5 apps; sources cited per row). Deterministic scoring `tools/score_exp1.py`
+(no LLM judge) validates every mapping against the frozen arm-3 verdicts and the raw arm-1
+scanner JSON, then computes precision/recall/F1/time. Results: `results/exp1_audit_results.md`,
+tables `results/tables/exp1_scoring.csv` + `exp1_gt_coverage.csv`, raw
+`results/raw/exp1_scoring/computation.json`.
+
+**Overall:** agent precision 96.6% (86/89), agent recall 80.6% (79/98) vs scanner recall
+42.9% (42/98), agent F1 87.9; expert review ≈ 760.5 min vs scanner ≈ 54 s; 0 expert-added
+findings (agent ≈ expert); 17 confirmed findings beyond the documented lists.
+
+- **Scoring commit:** recorded at the commit that adds this section (see `git log` for
+  `Exp 1 scoring`).
