@@ -64,4 +64,11 @@ estimates, not stopwatch measurements.
 
 ## Arm-3 freeze commit
 
-(recorded in the bookkeeping commit immediately following the freeze)
+- **Arm-3 freeze commit:** `dd4d4bd8575eaf112351051fc7397431fcf7b7c9`
+- **Date:** 2026-11-30
+- **What is frozen:** all `results/manual_audit/*_verification.csv` with the author's blind
+  verdicts, times, and notes (86 confirmed / 3 rejected / 0 added).
+
+Next (scoring, done after this freeze): build `results/manual_audit/<app>_groundtruth.csv`
+from each app's documented vulnerability list, then run the scoring script and record that
+commit here.
