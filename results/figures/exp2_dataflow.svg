@@ -46,7 +46,6 @@
   <text class="sub" x="696" y="176">users(balance,is_admin,</text>
   <text class="sub" x="696" y="192">  account_number,password)</text>
   <text class="sub" x="696" y="208">beneficiaries, transactions</text>
-  <text class="sub" x="696" y="228">(passwords stored plaintext)</text>
 
   <!-- flows -->
   <path class="flow" d="M240,135 L360,135"/>
@@ -57,7 +56,7 @@
   <text class="flowt" x="596" y="178">Sequelize</text>
 
   <!-- flaws callouts -->
-  <text class="flaw" x="312" y="300">Observed flaws (all confirmed against the running backend, results/raw/exp2_*):</text>
+  <text class="flaw" x="312" y="300">Observed flaws (all confirmed against the running backend):</text>
   <text class="flaw" x="312" y="318">1. Cleartext transport — no TLS; traffic readable/modifiable on the wire.</text>
   <text class="flaw" x="312" y="334">2. XOR "encryption" (key "amazing") — reversible; provides no confidentiality.</text>
   <text class="flaw" x="312" y="350">3. JWT forgery — HS256 secret is "secret"; forge any user/admin token -> takeover.</text>
