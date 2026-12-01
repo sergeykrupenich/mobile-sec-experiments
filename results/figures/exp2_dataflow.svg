@@ -3,15 +3,15 @@
     .box{fill:#ffffff;stroke:#333;stroke-width:1.5;rx:8}
     .lbl{font-size:13px;fill:#111;font-weight:bold}
     .sub{font-size:10.5px;fill:#444}
-    .flow{stroke:#2d7dd2;stroke-width:2;fill:none;marker-end:url(#a)}
-    .flowt{font-size:10px;fill:#2d7dd2}
+    .flow{stroke:#111;stroke-width:2;fill:none;marker-end:url(#a)}
+    .flowt{font-size:10px;fill:#111;font-weight:bold}
     .tb{fill:none;stroke:#c0392b;stroke-width:1.5;stroke-dasharray:6 4}
     .tbl{font-size:10.5px;fill:#c0392b;font-weight:bold}
     .flaw{font-size:10px;fill:#c0392b}
     .store{fill:#f4f4f4;stroke:#333;stroke-width:1.5}
   </style>
   <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
-    <path d="M0,0 L8,3 L0,6 Z" fill="#2d7dd2"/></marker></defs>
+    <path d="M0,0 L8,3 L0,6 Z" fill="#111"/></marker></defs>
   <text x="20" y="26" font-size="16" font-weight="bold">Exp 2 — Damn Vulnerable Bank data flow (client -> API -> DB), observed</text>
 
   <!-- trust boundary: device -->
@@ -49,9 +49,11 @@
 
   <!-- flows -->
   <path class="flow" d="M240,135 L360,135"/>
-  <text class="flowt" x="246" y="128">request enc_data + Bearer JWT</text>
+  <text class="flowt" x="246" y="116">request: enc_data body</text>
+  <text class="flowt" x="246" y="129">+ Bearer JWT</text>
   <path class="flow" d="M360,165 L240,165"/>
-  <text class="flowt" x="246" y="182">response enc_data</text>
+  <text class="flowt" x="246" y="184">response:</text>
+  <text class="flowt" x="246" y="197">enc_data body</text>
   <path class="flow" d="M590,185 L680,185"/>
   <text class="flowt" x="596" y="178">Sequelize</text>
 
